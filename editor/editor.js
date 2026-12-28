@@ -132,18 +132,6 @@
   const VIDEO = /\.(mp4|webm|mov|m4v)$/i, FILES = /\.(png|jpe?g|jfif|webp|gif|svg|avif|mp4|m4v|webm|mov)$/i;
   const folder = () => page.startsWith('work/') ? page.slice(5) : page;
   const upload = (blob, name) => api('/api/upload?folder=' + encodeURIComponent(folder()) + '&name=' + encodeURIComponent(name), { method: 'POST', body: blob }).then(r => r.src);
-  // Large photos are resized automatically so the site stays fast.
-  async function shrink(f) {
-    if (!/\.(png|jpe?g|jfif|webp)$/i.test(f.name)) return { blob: f, name: f.name };
-    const jfif = f.name.replace(/\.jfif$/i, '.jpg');
-    try {
-      const b = await createImageBitmap(f, { imageOrientation: 'from-image' }), s = Math.min(1, 2200 / Math.max(b.width, b.height));
-      if (s === 1 && f.size < 6e5) return { blob: f, name: jfif };
-      const c = el('canvas', { width: Math.round(b.width * s), height: Math.round(b.height * s) }); c.getContext('2d').drawImage(b, 0, 0, c.width, c.height);
-      const out = await new Promise(r => c.toBlob(r, 'image/webp', .85));
-      return out && out.size < f.size ? { blob: out, name: f.name.replace(/\.\w+$/, '.webp') } : { blob: f, name: jfif };
-    } catch (e) { return { blob: f, name: jfif }; }
-  }
   // Takes a still from a video, shown while the video loads.
   const still = src => new Promise(done => {
     const v = el('video', { muted: true, preload: 'auto', crossOrigin: 'anonymous' }), t = setTimeout(() => end(''), 15000);
@@ -157,14 +145,17 @@
     v.src = /^media\//.test(src) ? '/' + src : src;
   });
   async function bring(files) {
-    const out = [], bad = [];
+    const out = [], bad = [], over = [];
     for (const f of files) {
       if (!FILES.test(f.name)) { bad.push(f.name); continue; }
+      if (f.size > 1e8) { over.push(f.name + ' (' + Math.round(f.size / 1e6) + ' MB)'); continue; }
       status('Adding ' + f.name + ' (' + (out.length + 1) + ' of ' + files.length + ')');
-      const x = await shrink(f), src = await upload(x.blob, x.name), it = { src, caption: '' };
+      // Files are stored exactly as they are, so nothing loses quality.
+      const src = await upload(f, f.name.replace(/\.jfif$/i, '.jpg')), it = { src, caption: '' };
       if (VIDEO.test(src)) it.poster = await still(src);
       it.big = VIDEO.test(src) && f.size > 4e7 ? Math.round(f.size / 1e6) : 0; out.push(it);
     }
+    if (over.length) say('Too big for GitHub', para(over.join(', ') + '. GitHub does not accept files over 100 MB. For a video, upload it to YouTube or Vimeo and paste the link. For an image, export a smaller file.'));
     if (bad.length) say('Some files were skipped', para(bad.join(', ') + '. Use images (JPG, PNG, WebP, GIF, SVG) or videos (MP4, WebM, MOV).'));
     const big = out.filter(o => o.big); out.forEach(o => delete o.big);
     if (big.length) say('That video is large', para('It was added, but visitors will wait for it to load. For long videos, upload to YouTube or Vimeo and paste the link instead.'));
@@ -249,7 +240,7 @@
     const li = t => el('li', { textContent: t }), kids = [];
     if (r.missing.length) kids.push(para('Missing files: ' + r.missing.join(', ')));
     if (r.big.length) kids.push(para('GitHub does not accept files over 100 MB. Replace these with a YouTube or Vimeo link: ' + r.big.join(', ')));
-    if (r.remote) kids.push(para(r.remote + ' images and videos still load from Framer. Copy them first, before you cancel Framer.'));
+    if (r.remote) kids.push(para(r.remote + ' images and videos still load from Framer. Replace them with your own files before you cancel Framer.'));
     if (!r.git) return say('Not connected to GitHub yet', ...kids, para('Your ' + r.pages + ' pages are fine. Follow "PUBLISH WITH GITHUB.txt" in your Website folder to set it up once.'));
     kids.push(el('ol', {}, li('Open GitHub Desktop.'), li('If it shows Pull origin, click that first. It brings in projects you added on the admin page.'), li('Type a few words in Summary, then click Commit to main.'), li('Click Push origin. Your site updates in a few minutes.')));
     say('Ready to publish', ...kids);

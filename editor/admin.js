@@ -40,7 +40,7 @@
   function check(f) {
     if (/\.hei[cf]$/i.test(f.name)) throw new Error(f.name + ' is an iPhone HEIC photo. Save it as JPG first.');
     if (!VIDEO.test(f.name) && !IMAGE.test(f.name)) throw new Error(f.name + ' is not an image or video this site can show.');
-    if (f.size > LIMIT && !(IMAGE.test(f.name))) throw new Error(f.name + ' is ' + Math.round(f.size / 1e6) + ' MB. The limit is 40 MB. Upload it to YouTube or Vimeo and paste the link instead.');
+    if (f.size > LIMIT) throw new Error(f.name + ' is ' + Math.round(f.size / 1e6) + ' MB. The limit is 40 MB. ' + (VIDEO.test(f.name) ? 'Upload it to YouTube or Vimeo and paste the link instead.' : 'Add it with the editor on your computer instead.'));
   }
   ['cover', 'hero', 'more'].forEach(id => { $('#' + id).onchange = () => {
     const files = [...$('#' + id).files], box = $('[data-for=' + id + ']');
@@ -48,16 +48,6 @@
     try { files.forEach(check); msg(''); } catch (e) { box.replaceChildren(el('p', { className: 'bad', textContent: e.message })); }
   }; });
   const canvas = (src, w, h, s) => { const c = el('canvas', { width: Math.round(w * s), height: Math.round(h * s) }); c.getContext('2d').drawImage(src, 0, 0, c.width, c.height); return new Promise(r => c.toBlob(r, 'image/webp', .85)); };
-  async function shrink(f) {
-    const name = f.name.replace(/\.jfif$/i, '.jpg');
-    if (!/\.(png|jpe?g|jfif|webp)$/i.test(f.name)) return { data: f, name };
-    try {
-      const b = await createImageBitmap(f, { imageOrientation: 'from-image' }), s = Math.min(1, 2200 / Math.max(b.width, b.height));
-      if (s === 1 && f.size < 6e5) return { data: f, name };
-      const out = await canvas(b, b.width, b.height, s);
-      return out && out.type === 'image/webp' && out.size < f.size ? { data: out, name: name.replace(/\.\w+$/, '.webp') } : { data: f, name };
-    } catch (e) { throw new Error(f.name + ' could not be opened. Try saving it as JPG or PNG.'); }
-  }
   const still = f => new Promise(done => {
     const v = el('video', { muted: true, playsInline: true, preload: 'auto' }), u = URL.createObjectURL(f), t = setTimeout(() => end(null), 12000);
     const end = r => { clearTimeout(t); URL.revokeObjectURL(u); done(r); };
@@ -100,8 +90,8 @@
       const add = async f => {
         msg('Uploading ' + ++n + ' of ' + total + ': ' + f.name + '. Keep this page open.');
         if (VIDEO.test(f.name)) { const s = await still(f), it = { src: await put(f, f.name), caption: '' }; if (s) it.poster = await put(s, f.name.replace(/\.\w+$/, '-still.webp')); return it; }
-        const x = await shrink(f); if (x.data.size > LIMIT) throw new Error(f.name + ' is too big. The limit is 40 MB.');
-        return { src: await put(x.data, x.name), caption: '' };
+        // Files are stored exactly as they are, so nothing loses quality.
+        return { src: await put(f, f.name.replace(/\.jfif$/i, '.jpg')), caption: '' };
       };
       const c = cover ? await add(cover) : null, h = hero ? await add(hero) : heroLink, items = [];
       for (const f of more) items.push(await add(f)); items.push(...moreLinks);
