@@ -60,7 +60,7 @@
     function header(active) {
       const a = (id, label) => '<a href="' + pageHref(id) + '" data-page="' + id + '"' + (active === id ? ' aria-current="page"' : '') + '>' + label + '</a>';
       return '<header class="top"><a class="logo" href="' + pageHref('home') + '" data-page="home"><img src="' + esc(url(content.site.logo)) + '" alt="' + esc(content.site.name) + ', home" width="219" height="166"></a><nav>' +
-        a('home', 'Work') + a('architecture', 'Architecture') + a('about', 'About') + a('contact', 'Contact') + '</nav></header>';
+        a('home', 'Work') + (edit || content.projects.some(p => p.section === 'architecture' && !p.hidden) ? a('architecture', 'Architecture') : '') + a('about', 'About') + a('contact', 'Contact') + '</nav></header>';
     }
     function footer() {
       const s = content.site;
