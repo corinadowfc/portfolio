@@ -791,6 +791,105 @@
    ]
   },
   {
+   "slug": "leret-leret-graphic-animations",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "Twelve animated sweaters",
+   "kind": "Graphic animation",
+   "year": "2026",
+   "client": "LERET LERET",
+   "color": "#1f5c5c",
+   "cover": "media/leret-leret-graphic-animations/cover.jpg",
+   "summary": "Twelve short animations for LERET LERET sweaters. The design on each sweater comes to life: orcas swim, bunnies meet, and a basketball drops through the hoop.",
+   "role": "Animator",
+   "did": [
+    "Animated the designs of twelve sweaters in After Effects.",
+    "Exported each one as a vertical video for social media."
+   ],
+   "tools": [
+    "After Effects",
+    "Photoshop",
+    "Media Encoder"
+   ],
+   "credits": [
+    {
+     "role": "Animation",
+     "name": "Corina Dow"
+    }
+   ],
+   "hero": {
+    "src": "media/leret-leret-graphic-animations/guitar.mp4",
+    "caption": "",
+    "poster": "media/leret-leret-graphic-animations/guitar-still.webp"
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "The collection",
+     "text": "",
+     "columns": 4,
+     "items": [
+      {
+       "src": "media/leret-leret-graphic-animations/orcas.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/orcas-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/bunny.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/bunny-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/scorpion.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/scorpion-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/basketball.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/basketball-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/vegetables.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/vegetables-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/cowboy.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/cowboy-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/burgundy.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/burgundy-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/film.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/film-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/microgreens.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/microgreens-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/boxing.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/boxing-still.webp"
+      },
+      {
+       "src": "media/leret-leret-graphic-animations/vneck-2.mp4",
+       "caption": "",
+       "poster": "media/leret-leret-graphic-animations/vneck-2-still.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "sol-de-janeiro",
    "section": "work",
    "hidden": false,
