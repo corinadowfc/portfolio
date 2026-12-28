@@ -220,20 +220,24 @@
    "client": "Palatial",
    "color": "#1b1b1f",
    "cover": "media/platform/laptop-and-phone.jpg",
-   "summary": "A cloud platform that optimizes 3D architectural scenes, then streams them in the browser with geospatial context, real-time collaboration and live annotation tools.",
-   "role": "Product manager and C++ engineer",
+   "summary": "An online platform that turns architectural 3D models into interactive experiences in the browser. Users submit a project on a dashboard, and an automated pipeline imports, optimizes and packages it in Unreal Engine. It then streams from the cloud, with geospatial context, real-time collaboration and live annotation tools.",
+   "role": "Technical product manager and C++ engineer",
    "did": [
-    "Designed the optimization functionality and put it into the platform, to reduce draw calls and duplicate textures in incoming 3D scenes.",
-    "Created custom C++ classes and tasks for Unreal Engine editor tools that run these optimizations.",
-    "Used Dataprep from Datasmith to recognize and process models according to the 3D software they came from.",
-    "Managed the product."
+    "Led the product as Technical Product Manager: drew the pipeline architecture, managed the team's tasks and built parts of it myself.",
+    "Designed the optimization step that runs on every imported model, to cut draw calls and duplicate textures before streaming.",
+    "Wrote the Hierarchy Merge function in C++, and helped debug, rethink and rebuild the other optimization functions.",
+    "Came up with the step that detects which 3D software a model came from, so each optimization adapts to it. The CTO wrote it in Python.",
+    "Built most of the Unreal Engine pawns that start the experience and the tools inside it, plus the Blueprints that exchange messages with the pixel streaming machine in the cloud.",
+    "Worked with the CTO on changes to the pipeline queue and overall workflow."
    ],
    "tools": [
     "Unreal Engine",
     "C++",
+    "Blueprints",
     "Datasmith",
     "Dataprep",
     "Nanite",
+    "Pixel Streaming",
     "CoreWeave",
     "TensorWorks",
     "DynamoDB",
@@ -259,7 +263,7 @@
     },
     {
      "role": "React developer",
-     "name": "Anurag"
+     "name": "Anurag Kacham"
     },
     {
      "role": "UI",
@@ -277,36 +281,32 @@
    "blocks": [
     {
      "type": "points",
-     "title": "How the optimization works",
+     "title": "How the pipeline works",
      "text": "",
      "items": [
       {
-       "title": "Merging by hierarchy",
-       "text": "Meshes that belong to the same hierarchy are merged, so fewer meshes are rendered and there are fewer draw calls."
+       "title": "1. Submit",
+       "text": "A user creates a project on the dashboard, with a name and the Datasmith files to import."
       },
       {
-       "title": "Cluster merging",
-       "text": "Meshes are merged in clusters, based on their distance and material type."
+       "title": "2. Queue",
+       "text": "A webhook sends the job to the queue, which prompts a remote machine to start it."
       },
       {
-       "title": "Recognizing the source software",
-       "text": "Dataprep from Datasmith reads tag conventions specific to each 3D program, to recognize Revit families, Rhino blocks and 3ds Max groups."
+       "title": "3. Prepare",
+       "text": "A Python-led process checks that the Unreal Engine template project is clean, then opens it in headless mode so no resources are spent on display."
       },
       {
-       "title": "Replacing duplicates",
-       "text": "Duplicates coming in from the 3D software, including mirrored copies, are replaced with one identical mesh. This reduces draw calls and duplicate textures."
+       "title": "4. Import and optimize",
+       "text": "A Dataprep recipe imports the Datasmith files one by one. After each import, the optimization functions run in a specific order."
       },
       {
-       "title": "Instancing",
-       "text": "Identical meshes are turned into instances, to reduce draw calls further."
+       "title": "5. Package",
+       "text": "Only the necessary files move to a cleaner template, with lighting and post-processing already set up. The project is packaged there and sent to the server."
       },
       {
-       "title": "Nanite",
-       "text": "Nanite is enabled on all compatible meshes. Meshes are also split by shading type, which makes more of them compatible."
-      },
-      {
-       "title": "Merging lights",
-       "text": "Lights that fall within the same area and height are merged, taking hundreds of lights down to one rectangle light."
+       "title": "6. Stream",
+       "text": "A pixel streaming instance loads the package in the cloud, using CoreWeave and TensorWorks."
       }
      ]
     },
@@ -330,6 +330,56 @@
        "src": "media/platform/highlight-reel.mp4",
        "caption": "Highlight reel",
        "poster": "media/platform/highlight-reel-still.webp"
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "title": "How the optimization works",
+     "text": "",
+     "items": [
+      {
+       "title": "Recognizing the source software",
+       "text": "Before importing, the pipeline parses the Datasmith file to find which 3D software it came from, and stores the result. At the optimization step it passes that along, so each function uses the right tags and search method for Revit families, Rhino blocks or 3ds Max groups."
+      },
+      {
+       "title": "Hierarchy merge",
+       "text": "Repeated objects such as furniture arrive with tags, like the name of a Rhino block. This C++ function spots a tagged hierarchy and searches the whole scene recursively for others like it. It merges the first one into a single mesh, corrects the pivot point to match the original, and replaces every other copy with it. Fewer meshes means fewer draw calls."
+      },
+      {
+       "title": "Cluster merging",
+       "text": "Meshes are merged in clusters, based on their distance and material type."
+      },
+      {
+       "title": "Replacing duplicates",
+       "text": "Duplicates coming in from the 3D software, including mirrored copies, are replaced with one identical mesh. This reduces draw calls and duplicate textures."
+      },
+      {
+       "title": "Instancing",
+       "text": "Identical meshes are turned into instances, to reduce draw calls further."
+      },
+      {
+       "title": "Nanite",
+       "text": "Nanite is enabled on all compatible meshes. Meshes are also split by shading type, which makes more of them compatible."
+      },
+      {
+       "title": "Merging lights",
+       "text": "Lights that fall within the same area and height are merged, taking hundreds of lights down to one rectangle light."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "title": "Connecting the browser and Unreal Engine",
+     "text": "",
+     "items": [
+      {
+       "title": "Adapting to the device",
+       "text": "Blueprints receive the device type and orientation, even when it changes partway through a session."
+      },
+      {
+       "title": "Sending messages back",
+       "text": "They also send messages out, such as when a user quits, and pass along live annotations to be stored using dedicated servers."
       }
      ]
     },
