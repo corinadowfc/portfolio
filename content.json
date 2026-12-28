@@ -743,14 +743,21 @@
    "client": "Palatial",
    "color": "#7c1f22",
    "cover": "media/keynote/speaker.png",
-   "summary": "A virtual keynote prototype with a digital presenter, created through full-body motion capture and facial tracking and retargeted to a customized MetaHuman. The talk moves through changing 3D environments, with tools that appear through hand gestures.",
-   "role": "Interaction designer and developer",
+   "summary": "A virtual reality keynote prototype, delivered to stakeholders at a Fortune 500 financial firm. A digital presenter, created with full-body motion capture and facial tracking, guides the viewer through changing 3D environments, with tools that appear through hand gestures.",
+   "role": "Motion capture, character and interaction developer",
    "did": [
-    "Designed and developed the interactions, including the gesture-based controls.",
-    "Retargeted the motion capture to the MetaHuman presenter in Unreal Engine."
+    "Managed the talent for the motion capture recording, capturing the body with Xsens and the face with Faceware.",
+    "Cleaned and tested the captured data in the Xsens software, then brought it into Unreal Engine and retargeted it to a MetaHuman.",
+    "Sourced custom clothing for the MetaHuman, fitted it to the body and transferred the blend weights.",
+    "Synchronized the presenter's recorded voice with the body movements, which were captured at the same time.",
+    "Developed the gesture-based controls in Blueprints, with custom shaders that give the orbs a liquid feel when hands reach through them.",
+    "Animated the fingers of the virtual hands to match the user's gestures as they touch the controller buttons.",
+    "Packaged the final project for delivery to the stakeholders."
    ],
    "tools": [
     "Unreal Engine",
+    "Blueprints",
+    "MetaHuman",
     "Xsens",
     "Faceware",
     "Maya",
@@ -761,6 +768,10 @@
     {
      "role": "3D modeling",
      "name": "Volley Studio"
+    },
+    {
+     "role": "Motion capture and character setup",
+     "name": "Corina Dow"
     },
     {
      "role": "Interaction design and development",
