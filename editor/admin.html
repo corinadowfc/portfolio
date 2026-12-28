@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Add a project</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' blob:; media-src blob:; form-action 'self'; base-uri 'none'">
+<meta name="repo" content="{{repo}}"><meta name="branch" content="{{branch}}">
+<link rel="stylesheet" href="admin.css"></head><body>
+<main>
+<form id="login"><h1>Log in</h1>
+  <input name="username" autocomplete="username" value="admin" hidden>
+  <label for="key">Access key</label><input id="key" type="password" autocomplete="current-password" required>
+  <button>Log in</button><p id="login-msg" role="alert"></p></form>
+
+<form id="project" hidden><div class="head"><h1>Add a project</h1><button type="button" id="logout" class="quiet">Log out</button></div>
+  <label for="title">Title</label><input id="title" required maxlength="120">
+  <div class="two"><div><label for="kind">Type of work</label><input id="kind" placeholder="LED video, VR, plugin"></div>
+  <div><label for="year">Year</label><input id="year" inputmode="numeric"></div>
+  <div><label for="client">Client</label><input id="client"></div>
+  <div><label for="section">Page</label><select id="section"><option value="work">Work</option><option value="architecture">Architecture</option></select></div></div>
+
+  <h2>Images and videos</h2>
+  <label for="cover">Thumbnail for the home page</label><input id="cover" type="file" accept="image/*"><div class="shown" data-for="cover"></div>
+  <label for="hero">Main image or video</label><input id="hero" type="file" accept="image/*,video/*"><div class="shown" data-for="hero"></div>
+  <label for="hero-link">Or a YouTube, Vimeo or Sketchfab link</label><input id="hero-link" type="url" placeholder="https://">
+  <label for="more">Additional images and videos</label><input id="more" type="file" accept="image/*,video/*" multiple><div class="shown" data-for="more"></div>
+  <label for="more-links">Additional video links, one per line</label><textarea id="more-links" rows="2"></textarea>
+  <label for="more-title">Heading above them (optional)</label><input id="more-title">
+  <p class="hint">Videos can be up to 40 MB each. Use a link for anything bigger. Photos are resized for you.</p>
+
+  <h2>About the project</h2>
+  <label for="summary">What it is</label><textarea id="summary" rows="4" required></textarea>
+  <label for="role">Your role</label><input id="role" placeholder="Designer and 3D animator">
+  <label for="did">What I did, one point per line</label><textarea id="did" rows="5" required></textarea>
+  <h2>How it works (optional)</h2><p class="hint">Explain the functionality, one technique at a time.</p>
+  <div id="points"></div><button type="button" id="add-point" class="quiet">Add a point</button>
+
+  <h2>Details</h2>
+  <label for="tools">Tools, separated by commas</label><input id="tools" placeholder="Unreal Engine, C++">
+  <label for="credits">Credits, one per line, as Role: Name</label><textarea id="credits" rows="3" placeholder="Animation: Corina Dow"></textarea>
+  <div class="two"><div><label for="position">Position</label><select id="position"><option value="first">First on the page</option><option value="last">Last on the page</option></select></div>
+  <div><label for="size">Thumbnail size</label><select id="size"><option value="large">Large</option><option value="medium" selected>Medium</option><option value="small">Small</option></select></div>
+  <div><label for="color">Page color</label><input id="color" type="color" value="#14301c"></div>
+  <div><label for="visible">Show on the site</label><select id="visible"><option value="yes">Yes, publish it now</option><option value="no">No, keep it hidden for now</option></select></div></div>
+  <button id="submit">Add project</button><p id="msg" role="status"></p></form>
+
+<section id="done" hidden><h1 id="done-title"></h1><p id="done-msg" role="status"></p><p><a id="done-link" hidden>See it on your site</a></p><button type="button" id="again">Add another project</button></section>
+</main><script src="../render.js"></script><script src="admin.js"></script></body></html>

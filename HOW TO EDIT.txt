@@ -1,0 +1,28 @@
+EDITING YOUR WEBSITE
+
+1. Double-click "Edit my website". A black window opens (leave it open) and
+   your site appears in the browser.
+2. Change text: click it and type.
+3. Change an image or video: drag a file from your computer onto it, or point at
+   it and click Replace. You can also paste a YouTube, Vimeo or Sketchfab link.
+4. Move things: point at a project, image, section or line, then drag the blue
+   Move button, or use the arrows.
+5. On the home page, point at a project for: Open page, Size (large, medium,
+   small), Hide, Delete. Use "+ Add project" at the bottom for a new one.
+6. Changes save by themselves. Undo is at the top, or Ctrl+Z.
+7. Phone shows the page at phone size next to your work, and updates as you
+   edit. Click it again to close it.
+8. Preview shows the finished site. Publish checks everything and
+   tells you how to send it to GitHub.
+9. If you added a project on the /admin page, open GitHub Desktop and click
+   Fetch origin, then Pull origin, BEFORE you edit here.
+
+FOLDERS
+content.json   all your text and the order of everything
+notes.json     your yellow notes. They stay on this computer
+media          your images and videos
+backups        automatic older copies of content.json. To go back, close the
+               editor, copy one here and rename it content.json
+publish        the finished website, remade each time you click Publish
+editor         the program itself. To change fonts or colors for the whole
+               site, edit editor\site.css

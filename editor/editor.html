@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Edit my website</title>
+<link rel="icon" href="/media/site/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/editor/site.css"><link rel="stylesheet" href="/editor/editor.css"></head>
+<body class="editing">
+<div id="bar">
+  <label>Page <select id="page"></select></label>
+  <button id="undo" type="button">Undo</button><button id="redo" type="button">Redo</button>
+  <span id="status" role="status">Loading</span>
+  <button id="localize" type="button" hidden></button>
+  <button id="phone" type="button" aria-pressed="false">Phone</button>
+  <button id="preview" type="button">Preview</button>
+  <button id="publish" type="button" class="main">Publish</button>
+</div>
+<div id="page-body"></div>
+<aside id="phone-view" aria-label="Phone view" hidden><iframe id="phone-frame" title="Your page on a phone"></iframe></aside>
+<dialog id="picker" aria-labelledby="picker-title"><form method="dialog"><h2 id="picker-title">Choose an image or video</h2><button class="close" aria-label="Close">Close</button></form>
+  <div class="row"><button type="button" id="pick-file" class="main">Choose from computer</button><input id="file" type="file" hidden multiple>
+  <form id="link-form"><label for="link">Or paste a YouTube, Vimeo or Sketchfab link</label><div><input id="link" type="url" placeholder="https://"><button>Use link</button></div></form></div>
+  <h3>Already on your site</h3><div id="library"></div></dialog>
+<dialog id="message"><div id="message-body"></div><form method="dialog"><button class="main">Close</button></form></dialog>
+<script src="/editor/render.js"></script><script src="/editor/editor.js"></script>
+</body></html>

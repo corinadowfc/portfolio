@@ -1,0 +1,62 @@
+PUTTING YOUR SITE ON GITHUB (one time)
+
+Everything in the repository is public. Your notes, backups and the publish
+folder are left out automatically.
+
+A. PRIVACY FIRST
+1. On github.com: Settings > Emails > turn on "Keep my email addresses private".
+
+B. MAKE THE REPOSITORY AND PUSH
+1. Close the black editor window.
+2. Install GitHub Desktop from https://desktop.github.com and sign in.
+3. In File > Options > Git, choose the email ending in noreply.github.com.
+4. File > Add local repository > choose this Website folder. It says this is not
+   a repository yet: click "create a repository".
+5. Do not change the name or the path. Leave "Initialize with a README" off, and
+   set Git ignore and License to None. Click Create repository.
+6. Check that notes.json is NOT in the list of files. If you see it, stop.
+   If files are waiting in Changes, type a summary and click Commit to main.
+7. Click Publish repository. Name it portfolio. Untick "Keep this code private", then publish.
+
+C. TURN THE SITE ON
+1. On github.com, open the repository: Settings > Pages.
+2. Under Source, choose GitHub Actions.
+3. Open the Actions tab > Publish site > Run workflow. (The first automatic run
+   may show a red cross, because Pages was not on yet. That is fine.)
+4. When it turns green, your site is at
+   https://YOUR-USERNAME.github.io/portfolio/
+
+D. MAKE YOUR ADMIN KEY
+1. On github.com, click your picture: Settings > Developer settings >
+   Personal access tokens > Fine-grained tokens > Generate new token.
+2. Name it Website admin and choose when it expires.
+3. Repository access: Only select repositories > portfolio.
+4. Permissions: add Contents, and set it to Read and write. Nothing else.
+5. Generate it and copy it. GitHub shows it only once. Keep it in your password
+   manager. Never put it in a file in this folder or send it to anyone.
+6. Go to your site address followed by /admin/ and log in with it. Add a hidden
+   test project to try it.
+If the key is ever lost or seen by someone, delete it on that same GitHub page
+and make a new one.
+
+E. BEFORE YOU LEAVE FRAMER
+1. In the editor, click "Copy files from Framer". Then commit and push.
+
+F. CONNECT CID-3D.COM (last, once you are happy with the site)
+1. In the repository: Settings > Pages > Custom domain: www.cid-3d.com > Save.
+   Do this before changing anything at your domain company.
+2. At the company where you manage the domain, change the website records:
+     Type CNAME   Name www   Value YOUR-USERNAME.github.io
+     Type A       Name @     Values 185.199.108.153  185.199.109.153
+                                    185.199.110.153  185.199.111.153
+   Remove the old A and CNAME records that point to Framer.
+   Do NOT touch MX or TXT records. They run your email.
+3. Wait. It can take up to a day. Then tick Enforce HTTPS in Settings > Pages.
+4. Cancel Framer only after cid-3d.com shows the new site.
+
+
+EVERY TIME AFTER THAT
+
+On your computer: open GitHub Desktop and click Fetch origin, then Pull origin if
+it appears. Edit. Then Commit to main and Push origin.
+From anywhere: go to cid-3d.com/admin/ and add a project.

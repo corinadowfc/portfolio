@@ -1,0 +1,8 @@
+# These stay on your computer and are never uploaded.
+notes.json
+backups/
+publish/
+*.tmp
+*.part
+Thumbs.db
+desktop.ini

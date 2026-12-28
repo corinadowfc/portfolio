@@ -1,0 +1,1316 @@
+{
+ "site": {
+  "name": "Corina Dow",
+  "logo": "media/site/logo.webp",
+  "favicon": "media/site/favicon.png",
+  "description": "Portfolio of Corina Dow, creative technologist working in real-time 3D, LED video, VR and Unreal Engine.",
+  "intro": "Corina Dow is a creative technologist working in real-time 3D, LED video, VR and Unreal Engine tools.",
+  "archIntro": "Studio work from the Southern California Institute of Architecture (SCI-Arc).",
+  "email": "info@cid-3d.com",
+  "linkedin": "https://www.linkedin.com/in/corina-dow-74b4b376/",
+  "instagram": "https://www.instagram.com/cid_3d/",
+  "footer": "All rights reserved 2026"
+ },
+ "about": {
+  "title": "Corina Dow",
+  "photo": "media/site/corina-dow.webp",
+  "paragraphs": [
+   "Tech innovator and spatial designer who transforms ideas into immersive digital experiences. A graduate of the Southern California Institute of Architecture (SCI-Arc), she combines architectural thinking with advanced visualization technology to create compelling digital environments. Her work spans from visualization to enterprise-scale VR solutions, leveraging expertise in real-time rendering, motion capture, and interactive development.",
+   "While leading product innovation and technical direction at Palatial XR, where she delivered breakthrough virtual reality experiences for global brands and financial institutions, Corina identified an opportunity to serve clients seeking customized immersive solutions. This led her to found CID 3D, a studio dedicated to creating bespoke digital experiences that bridge the gap between imagination and technology. Her projects with CID range from animated GIFs to immersive high-fidelity VR environments.",
+   "Corina's expertise spans Unreal Engine, Meta Quest, Microsoft HoloLens, and Unity. Her background in architectural visualization and 3D modeling, combined with deep expertise in XR development, allows her to bridge the gap between creative vision and technical execution."
+  ],
+  "clientsTitle": "Clients",
+  "clients": [
+   {
+    "name": "Genoma Labs",
+    "logo": "media/clients/genoma-labs.webp",
+    "url": "https://www.genoma-labs.com/"
+   },
+   {
+    "name": "Aurum Systems",
+    "logo": "media/clients/aurum-systems.webp",
+    "url": "https://aurum.systems/"
+   },
+   {
+    "name": "LERET LERET",
+    "logo": "media/clients/leret-leret.webp",
+    "url": "https://leret-leret.com/"
+   },
+   {
+    "name": "East East",
+    "logo": "media/clients/east-east.webp",
+    "url": "https://easteastcreative.com/"
+   },
+   {
+    "name": "Palatial",
+    "logo": "media/clients/palatial.webp",
+    "url": "https://www.palatialxr.com/"
+   },
+   {
+    "name": "Redgert",
+    "logo": "media/clients/redgert.webp",
+    "url": "https://www.redgertcomms.com/"
+   }
+  ]
+ },
+ "contact": {
+  "title": "Have a project in mind?",
+  "text": "Write to me and tell me what you are working on."
+ },
+ "projects": [
+  {
+   "slug": "k-beauty-led-wall",
+   "section": "work",
+   "hidden": false,
+   "size": "large",
+   "title": "K-beauty LED wall animation",
+   "kind": "16K LED video and 3D animation",
+   "year": "2025",
+   "client": "Redgert",
+   "color": "#6f2a78",
+   "cover": "https://framerusercontent.com/images/fWixYTeRUpOdZUOW5MUKgflwY0.jpg",
+   "summary": "A 16K rendered video sequence for two large LED walls at the Korean Culture Center in Manhattan, New York. It is a 3D animation of downtown Seoul and its metro rail, with a train that moves seamlessly from one wall to the other.",
+   "role": "Designer, 3D animator and video developer",
+   "did": [
+    "Designed and animated the sequence in Unreal Engine.",
+    "Batch rendered it from Unreal Engine in 16K, using iRender cloud computing.",
+    "Synchronized the two LED walls so the train passes from one to the other seamlessly.",
+    "Did all the post-processing in After Effects."
+   ],
+   "tools": [
+    "Unreal Engine",
+    "iRender",
+    "After Effects",
+    "Media Encoder"
+   ],
+   "credits": [
+    {
+     "role": "Animation and post-processing",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Video development",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Photography and videography",
+     "name": "Constanza Carvallo @capturedbycun"
+    }
+   ],
+   "hero": {
+    "src": "https://framerusercontent.com/assets/dYuORcFjMEG0EKoab4bTzF5QvE.mp4",
+    "caption": "",
+    "poster": "media/home/dyuorcfjmeg0ekoab4btzf5qve-still.webp"
+   },
+   "blocks": [
+    {
+     "type": "points",
+     "title": "How two walls play as one",
+     "text": "",
+     "items": [
+      {
+       "title": "One render for both walls",
+       "text": "The two LED walls were batch rendered together as one, so the train crosses them in a single continuous movement."
+      },
+      {
+       "title": "Split in After Effects",
+       "text": "That single render was split into two separate videos, one for each wall. Because both come from the same source, they stay synchronized."
+      },
+      {
+       "title": "Rendered in the cloud",
+       "text": "Rendering ran from Unreal Engine on iRender cloud computing, in batches, to produce the video in 16K."
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "The sequence on the wall",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/assets/yKdZXvWK00RutCd08IjZT2pEA.mp4",
+       "caption": "",
+       "poster": "media/home/ykdzxvwk00rutcd08ijzt2pea-still.webp"
+      },
+      {
+       "src": "https://framerusercontent.com/assets/UFC049xARIYJ8kQwsHaFDe9QztI.mp4",
+       "caption": "",
+       "poster": "media/home/ufc049xariyj8kqwshafde9qzti-still.webp"
+      },
+      {
+       "src": "https://framerusercontent.com/assets/kwf42ZsMYPUHxHUNUB0mzLEX0.mp4",
+       "caption": "",
+       "poster": "media/home/kwf42zsmypuhxhunub0mzlex0-still.webp"
+      },
+      {
+       "src": "https://framerusercontent.com/assets/KZMmjxLy8rK5jfKKZlE6Rl3L8E.mp4",
+       "caption": "",
+       "poster": "media/home/kzmmjxly8rk5jfkkzle6rl3l8e-still.webp"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "In the space",
+     "text": "",
+     "columns": 3,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/images/5L62s7mNT3bEmgrSj7F5BV2o.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/qBj6clZj1LmGdEuWiblknfzDk.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/OdXbCqX6G75wCIsKiNXHhN0a6FM.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/h7TPVNdNKcLbIAU3DLbWMOprP7o.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/VI56jeTjLudILkdhZJ0lXZ238.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/SbCl75bMCxuBdBF2BDCQvriWUx8.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/CuD3sjYQntOzhYIBSfPfKWNFuQ.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/CE6Vt0M0uhY6x1UThd8Af1E1qg.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/frr2HVsNMMDybtpD0xp7Yweemvw.jpg",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "palatial-content-platform",
+   "section": "work",
+   "hidden": false,
+   "size": "medium",
+   "title": "Palatial content delivery platform",
+   "kind": "Pixel streaming web platform",
+   "year": "2023",
+   "client": "Palatial",
+   "color": "#1b1b1f",
+   "cover": "media/platform/laptop-and-phone.webp",
+   "summary": "A cloud platform that optimizes 3D architectural scenes, then streams them in the browser with geospatial context, real-time collaboration and live annotation tools.",
+   "role": "Product manager and C++ engineer",
+   "did": [
+    "Designed the optimization functionality and put it into the platform, to reduce draw calls and duplicate textures in incoming 3D scenes.",
+    "Created custom C++ classes and tasks for Unreal Engine editor tools that run these optimizations.",
+    "Used Dataprep from Datasmith to recognize and process models according to the 3D software they came from.",
+    "Managed the product."
+   ],
+   "tools": [
+    "Unreal Engine",
+    "C++",
+    "Datasmith",
+    "Dataprep",
+    "Nanite",
+    "CoreWeave",
+    "TensorWorks",
+    "DynamoDB",
+    "GitHub",
+    "Cloudflare"
+   ],
+   "credits": [
+    {
+     "role": "Technical direction",
+     "name": "Chris Healer"
+    },
+    {
+     "role": "Product management",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "C++ engineers",
+     "name": "Howard Song, Corina Dow, Kevin Vylet"
+    },
+    {
+     "role": "Cloud engineer",
+     "name": "David Godfrey"
+    },
+    {
+     "role": "React developer",
+     "name": "Anurag"
+    },
+    {
+     "role": "UI",
+     "name": "Mohit Shukla"
+    },
+    {
+     "role": "Editing",
+     "name": "Steven Ren"
+    }
+   ],
+   "hero": {
+    "src": "https://www.youtube.com/watch?v=6F65AFSOOPE",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "points",
+     "title": "How the optimization works",
+     "text": "",
+     "items": [
+      {
+       "title": "Merging by hierarchy",
+       "text": "Meshes that belong to the same hierarchy are merged, so fewer meshes are rendered and there are fewer draw calls."
+      },
+      {
+       "title": "Cluster merging",
+       "text": "Meshes are merged in clusters, based on their distance and material type."
+      },
+      {
+       "title": "Recognizing the source software",
+       "text": "Dataprep from Datasmith reads tag conventions specific to each 3D program, to recognize Revit families, Rhino blocks and 3ds Max groups."
+      },
+      {
+       "title": "Replacing duplicates",
+       "text": "Duplicates coming in from the 3D software, including mirrored copies, are replaced with one identical mesh. This reduces draw calls and duplicate textures."
+      },
+      {
+       "title": "Instancing",
+       "text": "Identical meshes are turned into instances, to reduce draw calls further."
+      },
+      {
+       "title": "Nanite",
+       "text": "Nanite is enabled on all compatible meshes. Meshes are also split by shading type, which makes more of them compatible."
+      },
+      {
+       "title": "Merging lights",
+       "text": "Lights that fall within the same area and height are merged, taking hundreds of lights down to one rectangle light."
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "The platform in use",
+     "text": "",
+     "columns": 3,
+     "items": [
+      {
+       "src": "https://www.youtube.com/watch?v=HCC-qh26t2w",
+       "caption": "Dashboard"
+      },
+      {
+       "src": "https://www.youtube.com/watch?v=v7zOXv7edCc",
+       "caption": "Queue"
+      },
+      {
+       "src": "https://www.youtube.com/watch?v=vlZA4zdIJE8",
+       "caption": "Highlight reel"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "On any device",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/platform/streaming.webp",
+       "caption": "Streaming to a phone"
+      },
+      {
+       "src": "media/platform/collaboration.webp",
+       "caption": "Collaboration and annotation"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Press",
+     "text": "Featured on Cesium's website: https://cesium.com/blog/2023/06/27/palatial-uses-google-photorealistic-3d-tiles-and-cesium-for-unreal-for-architectural-communication/"
+    }
+   ]
+  },
+  {
+   "slug": "optimization-plugins",
+   "section": "work",
+   "hidden": false,
+   "size": "medium",
+   "title": "Unreal Engine optimization plugins",
+   "kind": "C++ code plugins",
+   "year": "2024",
+   "client": "Palatial",
+   "color": "#3f5c00",
+   "cover": "media/plugins/cover.webp",
+   "summary": "A suite of C++ plugins for Unreal Engine that detect duplicate assets, merge hierarchies and create instances, cutting draw calls, memory use and load times in heavy scenes.",
+   "role": "Product manager and C++ engineer",
+   "did": [
+    "Created custom C++ classes and tasks for Unreal Engine editor tools that detect duplicates, merge hierarchies and create instances.",
+    "Managed the product."
+   ],
+   "tools": [
+    "Unreal Engine",
+    "C++",
+    "GitHub",
+    "Cloudflare"
+   ],
+   "credits": [
+    {
+     "role": "Technical direction",
+     "name": "Chris Healer"
+    },
+    {
+     "role": "Product management",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "C++ engineers",
+     "name": "Kevin Vylet, Naeem Akram, Corina Dow"
+    },
+    {
+     "role": "UI",
+     "name": "Connie Liu"
+    },
+    {
+     "role": "Editing",
+     "name": "Steven Ren"
+    }
+   ],
+   "hero": {
+    "src": "https://www.youtube.com/watch?v=o-KdC323eWI",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Analyze the scene",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/plugins/toolkit.webp",
+       "caption": ""
+      },
+      {
+       "src": "media/plugins/scene-analysis.webp",
+       "caption": ""
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "Merge, replace, instance",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/plugins/merge-1.webp",
+       "caption": "Hierarchy merge"
+      },
+      {
+       "src": "media/plugins/merge-2.webp",
+       "caption": "Hierarchy merge, per actor"
+      },
+      {
+       "src": "media/plugins/duplicates-1.webp",
+       "caption": "Replace duplicates"
+      },
+      {
+       "src": "media/plugins/duplicates-2.webp",
+       "caption": "How duplicates are resolved"
+      },
+      {
+       "src": "media/plugins/instances-1.webp",
+       "caption": "Create instances"
+      },
+      {
+       "src": "media/plugins/instances-2.webp",
+       "caption": "How instances are detected"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "avon-digital-twin",
+   "section": "work",
+   "hidden": false,
+   "size": "large",
+   "title": "Avon Air Force air range digital twin",
+   "kind": "Digital twin",
+   "year": "2025",
+   "client": "Aurum Systems",
+   "color": "#1f3d52",
+   "cover": "https://framerusercontent.com/images/ZpyAEBRdofEmkSMC9Xwa1nYQBw.png",
+   "summary": "A digital twin of the Avon Air Force air range base, built from GIS data and visualized in Unreal Engine.",
+   "role": "Designer and developer",
+   "did": [
+    "Processed the GIS data in ArcGIS.",
+    "Designed and developed the real-time visualization in Unreal Engine.",
+    "Kept the project under version control in GitHub."
+   ],
+   "tools": [
+    "Unreal Engine",
+    "ArcGIS",
+    "GitHub"
+   ],
+   "credits": [
+    {
+     "role": "Design and development",
+     "name": "Corina Dow"
+    }
+   ],
+   "hero": {
+    "src": "https://framerusercontent.com/images/ZpyAEBRdofEmkSMC9Xwa1nYQBw.png",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Views of the range",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/images/eHrOa91snH0qNeXqFTYu7eyjRo.png",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/3GfECrCJnpfN6NrtDo36dvANCh4.png",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/M1zKa47thTrzy2Z2fm9vBwQ2X9U.png",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/KuE5RHkWGLfn5eCMy8MQDziPlY.png",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/YpR9specqiwDU6MOU5wL0t6JzY.png",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/wfcWovEvtU1jjNSINyAUdsL4Sy0.png",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "sk-ii-interactive-retail",
+   "section": "work",
+   "hidden": false,
+   "size": "medium",
+   "title": "SK-II interactive retail experience",
+   "kind": "VR retail",
+   "year": "2022",
+   "client": "Palatial for SK-II",
+   "color": "#8c2a22",
+   "cover": "media/skii/boutique-front.webp",
+   "summary": "An immersive retail design experience built in Unreal Engine. Visitors explore different layouts of the boutique while voice-guided explanations of the materials and fixtures adapt to multiple languages.",
+   "role": "Interaction designer and developer",
+   "did": [
+    "Designed the interactions for exploring the boutique in VR.",
+    "Developed the experience and its interactive UI in Unreal Engine."
+   ],
+   "tools": [
+    "Unreal Engine",
+    "Meta Quest",
+    "Photoshop"
+   ],
+   "credits": [
+    {
+     "role": "3D modeling",
+     "name": "Volley Studio"
+    },
+    {
+     "role": "Interaction design and development",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "UX",
+     "name": "Mohit Shukla"
+    },
+    {
+     "role": "Editing",
+     "name": "Steven Ren"
+    }
+   ],
+   "hero": {
+    "src": "https://www.youtube.com/watch?v=s40V0bXCLY0",
+    "caption": "",
+    "poster": "media/skii/boutique-side.webp"
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Exploring the materials",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/skii/sugidama.webp",
+       "caption": "Sugidama"
+      },
+      {
+       "src": "media/skii/hinoki.webp",
+       "caption": "Hinoki"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "immersive-keynote",
+   "section": "work",
+   "hidden": false,
+   "size": "medium",
+   "title": "Immersive VR keynote",
+   "kind": "VR keynote prototype",
+   "year": "2021",
+   "client": "Palatial",
+   "color": "#7c1f22",
+   "cover": "media/keynote/speaker.webp",
+   "summary": "A virtual keynote prototype with a digital presenter, created through full-body motion capture and facial tracking and retargeted to a customized MetaHuman. The talk moves through changing 3D environments, with tools that appear through hand gestures.",
+   "role": "Interaction designer and developer",
+   "did": [
+    "Designed and developed the interactions, including the gesture-based controls.",
+    "Retargeted the motion capture to the MetaHuman presenter in Unreal Engine."
+   ],
+   "tools": [
+    "Unreal Engine",
+    "Xsens",
+    "Faceware",
+    "Maya",
+    "Blender",
+    "Meta Quest"
+   ],
+   "credits": [
+    {
+     "role": "3D modeling",
+     "name": "Volley Studio"
+    },
+    {
+     "role": "Interaction design and development",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "UX",
+     "name": "Mohit Shukla"
+    },
+    {
+     "role": "Editing",
+     "name": "Steven Ren"
+    }
+   ],
+   "hero": {
+    "src": "https://www.youtube.com/watch?v=yZnPZifzdeo",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "The stages",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/keynote/stage-1.webp",
+       "caption": ""
+      },
+      {
+       "src": "media/keynote/stage-2.webp",
+       "caption": ""
+      },
+      {
+       "src": "media/keynote/stage-3.webp",
+       "caption": ""
+      },
+      {
+       "src": "media/keynote/stage-4.webp",
+       "caption": ""
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "Process",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/keynote/blockout.webp",
+       "caption": "Early stage layout"
+      },
+      {
+       "src": "media/keynote/controls.webp",
+       "caption": "Gesture controls"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "leret-leret-rooms",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "Five cashmere rooms",
+   "kind": "Real-time 3D animation",
+   "year": "2022",
+   "client": "LERET LERET",
+   "color": "#6b5a00",
+   "cover": "media/leret-leret/rooms-cover.webp",
+   "summary": "A journey through five conceptual spaces, each one turning a LERET LERET cashmere design into an environment. The campaign takes the knit patterns and textures and makes them places to move through.",
+   "role": "3D artist and animator",
+   "did": [
+    "Modeled the five rooms in Rhino.",
+    "Animated and rendered them in Unreal Engine.",
+    "Finished the film in After Effects and exported it for social media."
+   ],
+   "tools": [
+    "Rhino",
+    "Unreal Engine",
+    "After Effects",
+    "Media Encoder"
+   ],
+   "credits": [
+    {
+     "role": "3D modeling",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Animation",
+     "name": "Corina Dow"
+    }
+   ],
+   "hero": {
+    "src": "media/leret-leret/rooms.mp4",
+    "caption": "",
+    "poster": "media/home/rooms-still.webp"
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "The sweaters behind the rooms",
+     "text": "",
+     "columns": 4,
+     "items": [
+      {
+       "src": "media/leret-leret/sweater-chess.webp",
+       "caption": ""
+      },
+      {
+       "src": "media/leret-leret/sweater-clouds.webp",
+       "caption": ""
+      },
+      {
+       "src": "media/leret-leret/sweater-colorlines.webp",
+       "caption": ""
+      },
+      {
+       "src": "media/leret-leret/sweater-hawaiian.webp",
+       "caption": ""
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "Explore a room in 3D",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://sketchfab.com/models/7803bf833b6c4b2e93038cc1550c48cf/embed",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "sol-de-janeiro",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "Sol de Janeiro packaging animation",
+   "kind": "Packaging animation",
+   "year": "2024",
+   "client": "East East",
+   "color": "#a8324a",
+   "cover": "media/sol-de-janeiro/cover.webp",
+   "summary": "A social media concept for the branding agency East East. Sol de Janeiro's packaging elements move across the screen as a playful pattern.",
+   "role": "Storyboard artist and animator",
+   "did": [
+    "Storyboarded the concept.",
+    "Animated the packaging elements in After Effects.",
+    "Exported it for social media."
+   ],
+   "tools": [
+    "Illustrator",
+    "Photoshop",
+    "After Effects",
+    "Media Encoder"
+   ],
+   "credits": [],
+   "hero": {
+    "src": "https://framerusercontent.com/assets/jfxD09hcTpLs6xAR6HIET7dUA0.mp4",
+    "caption": "",
+    "poster": "media/home/jfxd09hctpls6xar6hiet7dua0-still.webp"
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Variations",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/assets/I6ZBWvROcz17kFzAuxvBENS3CY.mp4",
+       "caption": "",
+       "poster": "media/home/i6zbwvrocz17kfzauxvbens3cy-still.webp"
+      },
+      {
+       "src": "https://framerusercontent.com/assets/0Mme1ep7xfLIQz7OLO4MwXh9kyM.mp4",
+       "caption": "",
+       "poster": "media/home/0mme1ep7xfliqz7olo4mwxh9kym-still.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "leret-leret-oranges",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "Falling oranges for sweater No. 25",
+   "kind": "Real-time 3D animation",
+   "year": "2022",
+   "client": "LERET LERET",
+   "color": "#2f4c78",
+   "cover": "media/leret-leret/oranges-cover.webp",
+   "summary": "An animation for LERET LERET's No. 25 design. Oranges fall onto a platform using real-world physics and settle into the sweater's motif.",
+   "role": "3D artist and animator",
+   "did": [
+    "Modeled the 3D scene in Rhino.",
+    "Simulated, animated and rendered the falling oranges in Unreal Engine.",
+    "Finished it in After Effects and exported it for social media."
+   ],
+   "tools": [
+    "Rhino",
+    "Unreal Engine",
+    "After Effects",
+    "Media Encoder"
+   ],
+   "credits": [
+    {
+     "role": "3D modeling",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Animation",
+     "name": "Corina Dow"
+    }
+   ],
+   "hero": {
+    "src": "media/leret-leret/oranges.mp4",
+    "caption": "",
+    "poster": "media/home/oranges-still.webp"
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "From sweater to scene",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/leret-leret/sweater-25.webp",
+       "caption": "Sweater No. 25"
+      },
+      {
+       "src": "media/leret-leret/oranges-process.mp4",
+       "caption": "Process",
+       "poster": "media/home/oranges-process-still.webp"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "Explore it in 3D",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://sketchfab.com/models/976b42fd7b5441b180455a8d33b29e7f/embed",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "leret-leret-beach",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "Living beach for sweater No. 41",
+   "kind": "Real-time 3D animation",
+   "year": "2022",
+   "client": "LERET LERET",
+   "color": "#a3431c",
+   "cover": "media/leret-leret/beach-cover.webp",
+   "summary": "An animation that brings LERET LERET's No. 41 to life. Palm trees sway, the sun rotates, and waves move in and out across a knitted beach.",
+   "role": "3D artist and animator",
+   "did": [
+    "Modeled the 3D scene in Rhino.",
+    "Animated and rendered it in Unreal Engine.",
+    "Finished it in After Effects and exported it for social media."
+   ],
+   "tools": [
+    "Rhino",
+    "Unreal Engine",
+    "After Effects",
+    "Media Encoder"
+   ],
+   "credits": [
+    {
+     "role": "3D modeling",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Animation",
+     "name": "Corina Dow"
+    }
+   ],
+   "hero": {
+    "src": "media/leret-leret/beach.mp4",
+    "caption": "",
+    "poster": "media/home/beach-still.webp"
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "From sweater to scene",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/leret-leret/sweater-41.webp",
+       "caption": "Sweater No. 41"
+      },
+      {
+       "src": "media/leret-leret/beach-2.mp4",
+       "caption": "",
+       "poster": "media/home/beach-2-still.webp"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "Explore it in 3D",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://sketchfab.com/models/3ae0d468721c414ba1c5a61854c52e36/embed",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "leret-leret-turntable",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "Spinning record for sweater No. 32",
+   "kind": "Real-time 3D animation",
+   "year": "2021",
+   "client": "LERET LERET",
+   "color": "#5e2229",
+   "cover": "media/leret-leret/turntable-cover.webp",
+   "summary": "An animation of LERET LERET's No. 32. The record player on the sweater starts to spin.",
+   "role": "3D artist and animator",
+   "did": [
+    "Modeled the 3D scene in Rhino.",
+    "Animated and rendered it in Unreal Engine.",
+    "Finished it in After Effects and exported it for social media."
+   ],
+   "tools": [
+    "Rhino",
+    "Unreal Engine",
+    "After Effects",
+    "Media Encoder"
+   ],
+   "credits": [
+    {
+     "role": "3D modeling",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Animation",
+     "name": "Corina Dow"
+    }
+   ],
+   "hero": {
+    "src": "media/leret-leret/turntable.mp4",
+    "caption": "",
+    "poster": "media/home/turntable-still.webp"
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "From sweater to scene",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/leret-leret/sweater-32.webp",
+       "caption": "Sweater No. 32"
+      },
+      {
+       "src": "media/leret-leret/turntable-2.mp4",
+       "caption": "",
+       "poster": "media/home/turntable-2-still.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "leret-leret-new-year",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "New Year's animation for sweater No. 74",
+   "kind": "Animated GIF",
+   "year": "2024",
+   "client": "LERET LERET",
+   "color": "#14213d",
+   "cover": "media/leret-leret/new-year-cover.webp",
+   "summary": "Arms wearing No. 74 reach for champagne as the knit pattern turns into bubbles.",
+   "role": "Storyboard artist and animator",
+   "did": [
+    "Storyboarded the concept.",
+    "Animated it in After Effects and exported it for social media."
+   ],
+   "tools": [
+    "Rhino",
+    "Unreal Engine",
+    "Illustrator",
+    "Photoshop",
+    "After Effects",
+    "Media Encoder"
+   ],
+   "credits": [],
+   "hero": {
+    "src": "https://framerusercontent.com/assets/uIKnYYnUbBFkuv9Cyo8Mu5rTuM.mp4",
+    "caption": "",
+    "poster": "media/home/uiknyynubbfkuv9cyo8mu5rtum-still.webp"
+   },
+   "blocks": []
+  },
+  {
+   "slug": "bunker-hill-towers",
+   "section": "architecture",
+   "hidden": false,
+   "size": "medium",
+   "title": "Bunker Hill Towers",
+   "kind": "Mixed-use tower complex",
+   "year": "2018",
+   "client": "SCI-Arc design studio",
+   "color": "#14301c",
+   "cover": "https://framerusercontent.com/images/aTsG8XbVRPzemTrL0UvR2SFEoRw.jpg",
+   "summary": "A mixed-use tower complex in Los Angeles, California. Shortlisted among more than 500 global entries in the Skyhive 2020 Skyscraper Challenge.",
+   "role": "Designer, with Santiago Alvarez",
+   "did": [
+    "Designed the project in collaboration with Santiago Alvarez."
+   ],
+   "tools": [
+    "Grasshopper",
+    "Rhino",
+    "Illustrator",
+    "Photoshop",
+    "Canon DSLR"
+   ],
+   "credits": [
+    {
+     "role": "Design",
+     "name": "Corina Dow, Santiago Alvarez"
+    },
+    {
+     "role": "Instructor",
+     "name": "Maxi Spina"
+    }
+   ],
+   "hero": {
+    "src": "https://framerusercontent.com/images/aTsG8XbVRPzemTrL0UvR2SFEoRw.jpg",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Drawings and models",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/images/arUIms2GQTgVYj5VUxa82J6Z8eE.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/1OPPeNUCBJZaKKxD0a8TYaehAU.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/SUxkEgGcSNpXrF0uqBVpaff75ts.jpg",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "barcelona-public-library",
+   "section": "architecture",
+   "hidden": false,
+   "size": "medium",
+   "title": "Barcelona Public Library",
+   "kind": "Public library",
+   "year": "2019",
+   "client": "SCI-Arc design studio",
+   "color": "#14301c",
+   "cover": "https://framerusercontent.com/images/cizfcvswNj4Rbel9C4zmNn15m0.jpg",
+   "summary": "A public library in Barcelona, Spain.",
+   "role": "Designer, with Rongyi Tang",
+   "did": [
+    "Designed the project in collaboration with Rongyi Tang."
+   ],
+   "tools": [
+    "Rhino",
+    "Grasshopper",
+    "Illustrator",
+    "Photoshop"
+   ],
+   "credits": [
+    {
+     "role": "Design",
+     "name": "Corina Dow, Rongyi Tang"
+    },
+    {
+     "role": "Instructor",
+     "name": "Peter Trummer"
+    }
+   ],
+   "hero": {
+    "src": "https://framerusercontent.com/images/cizfcvswNj4Rbel9C4zmNn15m0.jpg",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Drawings and models",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/images/UoqskzIDblYcU8jyEXsObTNTNSk.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://framerusercontent.com/images/Vx9JNywePoj9fPrLKQwHPHoOa8.jpg",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "boyle-heights-housing",
+   "section": "architecture",
+   "hidden": false,
+   "size": "medium",
+   "title": "Boyle Heights Housing Complex",
+   "kind": "Multi-family housing",
+   "year": "2019",
+   "client": "SCI-Arc design studio",
+   "color": "#14301c",
+   "cover": "https://framerusercontent.com/images/nLW1yzeRWlmcbOKbmlWNeC9Av8.jpg",
+   "summary": "A multi-family housing complex in Boyle Heights, Los Angeles.",
+   "role": "Designer",
+   "did": [
+    "Designed the project."
+   ],
+   "tools": [
+    "Rhino",
+    "Illustrator",
+    "CNC milling"
+   ],
+   "credits": [
+    {
+     "role": "Design",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Instructor",
+     "name": "Anna Neimark"
+    }
+   ],
+   "hero": {
+    "src": "https://framerusercontent.com/images/nLW1yzeRWlmcbOKbmlWNeC9Av8.jpg",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Drawings and models",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/images/mLtO22a5ofhnQ0TwtNuJTubZIQ.jpg",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "phygital-architecture",
+   "section": "architecture",
+   "hidden": false,
+   "size": "medium",
+   "title": "Phygital Architecture",
+   "kind": "Small housing complex",
+   "year": "2019",
+   "client": "SCI-Arc design studio",
+   "color": "#14301c",
+   "cover": "https://framerusercontent.com/images/rDngcu7Jwc3pVpRal0GuaNbyqc.jpg",
+   "summary": "A small housing complex with no specific location.",
+   "role": "Designer, with Santiago Alvarez and Abeeha Abid",
+   "did": [
+    "Designed the project in collaboration with Santiago Alvarez and Abeeha Abid."
+   ],
+   "tools": [
+    "Rhino",
+    "Illustrator",
+    "Grasshopper",
+    "Unity AR",
+    "Cinema 4D"
+   ],
+   "credits": [
+    {
+     "role": "Design",
+     "name": "Corina Dow, Santiago Alvarez, Abeeha Abid"
+    },
+    {
+     "role": "Instructor",
+     "name": "Devyn Weiser"
+    }
+   ],
+   "hero": {
+    "src": "https://framerusercontent.com/images/rDngcu7Jwc3pVpRal0GuaNbyqc.jpg",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Drawings and models",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://framerusercontent.com/images/mG8iXvS3YRMbFvRQHxW8vmw1UmQ.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://www.youtube.com/watch?v=bzWMdhnpimQ",
+       "caption": "Baptistery"
+      },
+      {
+       "src": "https://framerusercontent.com/images/bbEXmRCqJDP2zQ7utKjcJA9feQ.jpg",
+       "caption": ""
+      },
+      {
+       "src": "https://www.youtube.com/watch?v=tXD-pyZz3o0",
+       "caption": "Developed surface",
+       "poster": "https://framerusercontent.com/images/bbEXmRCqJDP2zQ7utKjcJA9feQ.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "predictable-los-angeles",
+   "section": "architecture",
+   "hidden": false,
+   "size": "medium",
+   "title": "Predictable Los Angeles",
+   "kind": "City redevelopment",
+   "year": "2020",
+   "client": "SCI-Arc design studio",
+   "color": "#14301c",
+   "cover": "https://framerusercontent.com/images/hYGqJY3OXiYGOlnLoDinFSLgRqk.jpg",
+   "summary": "A city redevelopment project in Lucerne Valley, California.",
+   "role": "Designer",
+   "did": [
+    "Designed the project."
+   ],
+   "tools": [
+    "Rhino",
+    "Processing",
+    "Google Colab",
+    "Python",
+    "Java",
+    "Cinema 4D"
+   ],
+   "credits": [
+    {
+     "role": "Design",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Instructor",
+     "name": "Casey Rehm"
+    }
+   ],
+   "hero": {
+    "src": "https://framerusercontent.com/images/hYGqJY3OXiYGOlnLoDinFSLgRqk.jpg",
+    "caption": ""
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "Drawings and models",
+     "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "https://www.youtube.com/watch?v=LXNCu630mSg",
+       "caption": "Clay digging sequence"
+      },
+      {
+       "src": "https://framerusercontent.com/images/pklYBlaPgXzgyBcXEzmzAbLAX4.jpg",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
