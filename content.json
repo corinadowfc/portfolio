@@ -1,7 +1,7 @@
 {
  "site": {
   "name": "Corina Dow",
-  "logo": "media/site/logo.webp",
+  "logo": "media/site/logo.png",
   "favicon": "media/site/favicon.png",
   "description": "Portfolio of Corina Dow, creative technologist working in real-time 3D, LED video, VR and Unreal Engine.",
   "intro": "Corina Dow is a creative technologist working in real-time 3D, LED video, VR and Unreal Engine tools.",
@@ -13,7 +13,7 @@
  },
  "about": {
   "title": "Corina Dow",
-  "photo": "media/site/corina-dow.webp",
+  "photo": "media/site/corina-dow.jpg",
   "paragraphs": [
    "Tech innovator and spatial designer who transforms ideas into immersive digital experiences. A graduate of the Southern California Institute of Architecture (SCI-Arc), she combines architectural thinking with advanced visualization technology to create compelling digital environments. Her work spans from visualization to enterprise-scale VR solutions, leveraging expertise in real-time rendering, motion capture, and interactive development.",
    "While leading product innovation and technical direction at Palatial XR, where she delivered breakthrough virtual reality experiences for global brands and financial institutions, Corina identified an opportunity to serve clients seeking customized immersive solutions. This led her to found CID 3D, a studio dedicated to creating bespoke digital experiences that bridge the gap between imagination and technology. Her projects with CID range from animated GIFs to immersive high-fidelity VR environments.",
@@ -23,32 +23,32 @@
   "clients": [
    {
     "name": "Genoma Labs",
-    "logo": "media/clients/genoma-labs.webp",
+    "logo": "media/clients/genoma-labs.png",
     "url": "https://www.genoma-labs.com/"
    },
    {
     "name": "Aurum Systems",
-    "logo": "media/clients/aurum-systems.webp",
+    "logo": "media/clients/aurum-systems.png",
     "url": "https://aurum.systems/"
    },
    {
     "name": "LERET LERET",
-    "logo": "media/clients/leret-leret.webp",
+    "logo": "media/clients/leret-leret.png",
     "url": "https://leret-leret.com/"
    },
    {
     "name": "East East",
-    "logo": "media/clients/east-east.webp",
+    "logo": "media/clients/east-east.png",
     "url": "https://easteastcreative.com/"
    },
    {
     "name": "Palatial",
-    "logo": "media/clients/palatial.webp",
+    "logo": "media/clients/palatial.png",
     "url": "https://www.palatialxr.com/"
    },
    {
     "name": "Redgert",
-    "logo": "media/clients/redgert.webp",
+    "logo": "media/clients/redgert.png",
     "url": "https://www.redgertcomms.com/"
    }
   ]
@@ -68,7 +68,7 @@
    "year": "2025",
    "client": "Redgert",
    "color": "#6f2a78",
-   "cover": "https://framerusercontent.com/images/fWixYTeRUpOdZUOW5MUKgflwY0.jpg",
+   "cover": "media/k-beauty-led-wall/cover.jpg",
    "summary": "A 16K rendered video sequence for two large LED walls at the Korean Culture Center in Manhattan, New York. It is a 3D animation of downtown Seoul and its metro rail, with a train that moves seamlessly from one wall to the other.",
    "role": "Designer, 3D animator and video developer",
    "did": [
@@ -98,7 +98,7 @@
     }
    ],
    "hero": {
-    "src": "https://framerusercontent.com/assets/dYuORcFjMEG0EKoab4bTzF5QvE.mp4",
+    "src": "media/k-beauty-led-wall/c0184-optimized.mp4",
     "caption": "",
     "poster": "media/home/dyuorcfjmeg0ekoab4btzf5qve-still.webp"
    },
@@ -126,25 +126,38 @@
      "type": "media",
      "title": "The sequence on the wall",
      "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "media/k-beauty-led-wall/c0170.mp4",
+       "caption": "",
+       "poster": "media/k-beauty-led-wall/c0170-still.webp"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "",
+     "text": "",
      "columns": 2,
      "items": [
       {
-       "src": "https://framerusercontent.com/assets/yKdZXvWK00RutCd08IjZT2pEA.mp4",
+       "src": "media/k-beauty-led-wall/c0177.mp4",
        "caption": "",
        "poster": "media/home/ykdzxvwk00rutcd08ijzt2pea-still.webp"
       },
       {
-       "src": "https://framerusercontent.com/assets/UFC049xARIYJ8kQwsHaFDe9QztI.mp4",
+       "src": "media/k-beauty-led-wall/c0145.mp4",
        "caption": "",
        "poster": "media/home/ufc049xariyj8kqwshafde9qzti-still.webp"
       },
       {
-       "src": "https://framerusercontent.com/assets/kwf42ZsMYPUHxHUNUB0mzLEX0.mp4",
+       "src": "media/k-beauty-led-wall/c0141.mp4",
        "caption": "",
        "poster": "media/home/kwf42zsmypuhxhunub0mzlex0-still.webp"
       },
       {
-       "src": "https://framerusercontent.com/assets/KZMmjxLy8rK5jfKKZlE6Rl3L8E.mp4",
+       "src": "media/k-beauty-led-wall/c0183.mp4",
        "caption": "",
        "poster": "media/home/kzmmjxly8rk5jfkkzle6rl3l8e-still.webp"
       }
@@ -157,39 +170,39 @@
      "columns": 3,
      "items": [
       {
-       "src": "https://framerusercontent.com/images/5L62s7mNT3bEmgrSj7F5BV2o.jpg",
+       "src": "media/k-beauty-led-wall/dsc00661.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/qBj6clZj1LmGdEuWiblknfzDk.jpg",
+       "src": "media/k-beauty-led-wall/dsc09520.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/OdXbCqX6G75wCIsKiNXHhN0a6FM.jpg",
+       "src": "media/k-beauty-led-wall/dsc09508.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/h7TPVNdNKcLbIAU3DLbWMOprP7o.jpg",
+       "src": "media/k-beauty-led-wall/dsc09951.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/VI56jeTjLudILkdhZJ0lXZ238.jpg",
+       "src": "media/k-beauty-led-wall/dsc00469.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/SbCl75bMCxuBdBF2BDCQvriWUx8.jpg",
+       "src": "media/k-beauty-led-wall/dsc00492.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/CuD3sjYQntOzhYIBSfPfKWNFuQ.jpg",
+       "src": "media/k-beauty-led-wall/dsc00483.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/CE6Vt0M0uhY6x1UThd8Af1E1qg.jpg",
+       "src": "media/k-beauty-led-wall/dsc09513.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/frr2HVsNMMDybtpD0xp7Yweemvw.jpg",
+       "src": "media/k-beauty-led-wall/dsc00607.jpg",
        "caption": ""
       }
      ]
@@ -206,7 +219,7 @@
    "year": "2023",
    "client": "Palatial",
    "color": "#1b1b1f",
-   "cover": "media/platform/laptop-and-phone.webp",
+   "cover": "media/platform/laptop-and-phone.jpg",
    "summary": "A cloud platform that optimizes 3D architectural scenes, then streams them in the browser with geospatial context, real-time collaboration and live annotation tools.",
    "role": "Product manager and C++ engineer",
    "did": [
@@ -324,11 +337,11 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/platform/streaming.webp",
+       "src": "media/platform/streaming.jpg",
        "caption": "Streaming to a phone"
       },
       {
-       "src": "media/platform/collaboration.webp",
+       "src": "media/platform/collaboration.jpg",
        "caption": "Collaboration and annotation"
       }
      ]
@@ -350,7 +363,7 @@
    "year": "2024",
    "client": "Palatial",
    "color": "#3f5c00",
-   "cover": "media/plugins/cover.webp",
+   "cover": "media/plugins/cover.jpg",
    "summary": "A suite of C++ plugins for Unreal Engine that detect duplicate assets, merge hierarchies and create instances, cutting draw calls, memory use and load times in heavy scenes.",
    "role": "Product manager and C++ engineer",
    "did": [
@@ -397,11 +410,11 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/plugins/toolkit.webp",
+       "src": "media/plugins/toolkit.jpg",
        "caption": ""
       },
       {
-       "src": "media/plugins/scene-analysis.webp",
+       "src": "media/plugins/scene-analysis.jpg",
        "caption": ""
       }
      ]
@@ -413,27 +426,27 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/plugins/merge-1.webp",
+       "src": "media/plugins/merge-1.jpg",
        "caption": "Hierarchy merge"
       },
       {
-       "src": "media/plugins/merge-2.webp",
+       "src": "media/plugins/merge-2.jpg",
        "caption": "Hierarchy merge, per actor"
       },
       {
-       "src": "media/plugins/duplicates-1.webp",
+       "src": "media/plugins/duplicates-1.jpg",
        "caption": "Replace duplicates"
       },
       {
-       "src": "media/plugins/duplicates-2.webp",
+       "src": "media/plugins/duplicates-2.jpg",
        "caption": "How duplicates are resolved"
       },
       {
-       "src": "media/plugins/instances-1.webp",
+       "src": "media/plugins/instances-1.jpg",
        "caption": "Create instances"
       },
       {
-       "src": "media/plugins/instances-2.webp",
+       "src": "media/plugins/instances-2.jpg",
        "caption": "How instances are detected"
       }
      ]
@@ -450,11 +463,13 @@
    "year": "2025",
    "client": "Aurum Systems",
    "color": "#1f3d52",
-   "cover": "https://framerusercontent.com/images/ZpyAEBRdofEmkSMC9Xwa1nYQBw.png",
+   "cover": "media/avon-digital-twin/avon-range-1.png",
    "summary": "A digital twin of the Avon Air Force air range base, built from GIS data and visualized in Unreal Engine.",
    "role": "Designer and developer",
    "did": [
-    "Processed the GIS data in ArcGIS.",
+    "Built the terrain from a heightmap.",
+    "Edited shapefiles in ArcGIS for the streets, roads, rivers and other water bodies.",
+    "Used GIS masks to populate the landscape in Unreal Engine with millions of trees, in a quick, data-driven and performant way.",
     "Designed and developed the real-time visualization in Unreal Engine.",
     "Kept the project under version control in GitHub."
    ],
@@ -470,10 +485,45 @@
     }
    ],
    "hero": {
-    "src": "https://framerusercontent.com/images/ZpyAEBRdofEmkSMC9Xwa1nYQBw.png",
+    "src": "media/avon-digital-twin/avon-range-1.png",
     "caption": ""
    },
    "blocks": [
+    {
+     "type": "points",
+     "title": "How the landscape was built",
+     "text": "",
+     "items": [
+      {
+       "title": "Terrain from a heightmap",
+       "text": "The terrain itself was built from a heightmap."
+      },
+      {
+       "title": "Roads and water from shapefiles",
+       "text": "Shapefiles for the streets, roads, rivers and other water bodies were edited in ArcGIS."
+      },
+      {
+       "title": "Millions of trees from masks",
+       "text": "GIS masks were used to populate the landscape in Unreal Engine. This made it possible to place millions of trees in a quick, data-driven and performant way."
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "The masks behind the landscape",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/avon-digital-twin/tree-mask.png",
+       "caption": "Tree mask"
+      },
+      {
+       "src": "media/avon-digital-twin/grass-mask.png",
+       "caption": "Grass mask"
+      }
+     ]
+    },
     {
      "type": "media",
      "title": "Views of the range",
@@ -481,27 +531,27 @@
      "columns": 2,
      "items": [
       {
-       "src": "https://framerusercontent.com/images/eHrOa91snH0qNeXqFTYu7eyjRo.png",
+       "src": "media/avon-digital-twin/avon-range-2.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/3GfECrCJnpfN6NrtDo36dvANCh4.png",
+       "src": "media/avon-digital-twin/avon-range-3.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/M1zKa47thTrzy2Z2fm9vBwQ2X9U.png",
+       "src": "media/avon-digital-twin/avon-range-4.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/KuE5RHkWGLfn5eCMy8MQDziPlY.png",
+       "src": "media/avon-digital-twin/avon-range-5.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/YpR9specqiwDU6MOU5wL0t6JzY.png",
+       "src": "media/avon-digital-twin/avon-range-6.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/wfcWovEvtU1jjNSINyAUdsL4Sy0.png",
+       "src": "media/avon-digital-twin/avon-range-7.png",
        "caption": ""
       }
      ]
@@ -518,7 +568,7 @@
    "year": "2022",
    "client": "Palatial for SK-II",
    "color": "#8c2a22",
-   "cover": "media/skii/boutique-front.webp",
+   "cover": "media/skii/boutique-front.png",
    "summary": "An immersive retail design experience built in Unreal Engine. Visitors explore different layouts of the boutique while voice-guided explanations of the materials and fixtures adapt to multiple languages.",
    "role": "Interaction designer and developer",
    "did": [
@@ -551,7 +601,7 @@
    "hero": {
     "src": "https://www.youtube.com/watch?v=s40V0bXCLY0",
     "caption": "",
-    "poster": "media/skii/boutique-side.webp"
+    "poster": "media/skii/boutique-side.png"
    },
    "blocks": [
     {
@@ -561,11 +611,11 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/skii/sugidama.webp",
+       "src": "media/skii/sugidama.png",
        "caption": "Sugidama"
       },
       {
-       "src": "media/skii/hinoki.webp",
+       "src": "media/skii/hinoki.png",
        "caption": "Hinoki"
       }
      ]
@@ -582,7 +632,7 @@
    "year": "2021",
    "client": "Palatial",
    "color": "#7c1f22",
-   "cover": "media/keynote/speaker.webp",
+   "cover": "media/keynote/speaker.png",
    "summary": "A virtual keynote prototype with a digital presenter, created through full-body motion capture and facial tracking and retargeted to a customized MetaHuman. The talk moves through changing 3D environments, with tools that appear through hand gestures.",
    "role": "Interaction designer and developer",
    "did": [
@@ -627,19 +677,19 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/keynote/stage-1.webp",
+       "src": "media/keynote/stage-1.jpg",
        "caption": ""
       },
       {
-       "src": "media/keynote/stage-2.webp",
+       "src": "media/keynote/stage-2.jpg",
        "caption": ""
       },
       {
-       "src": "media/keynote/stage-3.webp",
+       "src": "media/keynote/stage-3.jpg",
        "caption": ""
       },
       {
-       "src": "media/keynote/stage-4.webp",
+       "src": "media/keynote/stage-4.jpg",
        "caption": ""
       }
      ]
@@ -651,11 +701,11 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/keynote/blockout.webp",
+       "src": "media/keynote/blockout.png",
        "caption": "Early stage layout"
       },
       {
-       "src": "media/keynote/controls.webp",
+       "src": "media/keynote/controls.jpg",
        "caption": "Gesture controls"
       }
      ]
@@ -672,7 +722,7 @@
    "year": "2022",
    "client": "LERET LERET",
    "color": "#6b5a00",
-   "cover": "media/leret-leret/rooms-cover.webp",
+   "cover": "media/leret-leret/rooms-cover.jpg",
    "summary": "A journey through five conceptual spaces, each one turning a LERET LERET cashmere design into an environment. The campaign takes the knit patterns and textures and makes them places to move through.",
    "role": "3D artist and animator",
    "did": [
@@ -709,19 +759,19 @@
      "columns": 4,
      "items": [
       {
-       "src": "media/leret-leret/sweater-chess.webp",
+       "src": "media/leret-leret/sweater-chess.png",
        "caption": ""
       },
       {
-       "src": "media/leret-leret/sweater-clouds.webp",
+       "src": "media/leret-leret/sweater-clouds.png",
        "caption": ""
       },
       {
-       "src": "media/leret-leret/sweater-colorlines.webp",
+       "src": "media/leret-leret/sweater-colorlines.png",
        "caption": ""
       },
       {
-       "src": "media/leret-leret/sweater-hawaiian.webp",
+       "src": "media/leret-leret/sweater-hawaiian.png",
        "caption": ""
       }
      ]
@@ -750,7 +800,7 @@
    "year": "2024",
    "client": "East East",
    "color": "#a8324a",
-   "cover": "media/sol-de-janeiro/cover.webp",
+   "cover": "media/sol-de-janeiro/cover.jpg",
    "summary": "A social media concept for the branding agency East East. Sol de Janeiro's packaging elements move across the screen as a playful pattern.",
    "role": "Storyboard artist and animator",
    "did": [
@@ -801,7 +851,7 @@
    "year": "2022",
    "client": "LERET LERET",
    "color": "#2f4c78",
-   "cover": "media/leret-leret/oranges-cover.webp",
+   "cover": "media/leret-leret/oranges-cover.jpg",
    "summary": "An animation for LERET LERET's No. 25 design. Oranges fall onto a platform using real-world physics and settle into the sweater's motif.",
    "role": "3D artist and animator",
    "did": [
@@ -838,7 +888,7 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/leret-leret/sweater-25.webp",
+       "src": "media/leret-leret/sweater-25.png",
        "caption": "Sweater No. 25"
       },
       {
@@ -872,7 +922,7 @@
    "year": "2022",
    "client": "LERET LERET",
    "color": "#a3431c",
-   "cover": "media/leret-leret/beach-cover.webp",
+   "cover": "media/leret-leret/beach-cover.jpg",
    "summary": "An animation that brings LERET LERET's No. 41 to life. Palm trees sway, the sun rotates, and waves move in and out across a knitted beach.",
    "role": "3D artist and animator",
    "did": [
@@ -909,7 +959,7 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/leret-leret/sweater-41.webp",
+       "src": "media/leret-leret/sweater-41.png",
        "caption": "Sweater No. 41"
       },
       {
@@ -943,7 +993,7 @@
    "year": "2021",
    "client": "LERET LERET",
    "color": "#5e2229",
-   "cover": "media/leret-leret/turntable-cover.webp",
+   "cover": "media/leret-leret/turntable-cover.jpg",
    "summary": "An animation of LERET LERET's No. 32. The record player on the sweater starts to spin.",
    "role": "3D artist and animator",
    "did": [
@@ -980,7 +1030,7 @@
      "columns": 2,
      "items": [
       {
-       "src": "media/leret-leret/sweater-32.webp",
+       "src": "media/leret-leret/sweater-32.png",
        "caption": "Sweater No. 32"
       },
       {
@@ -1002,7 +1052,7 @@
    "year": "2024",
    "client": "LERET LERET",
    "color": "#14213d",
-   "cover": "media/leret-leret/new-year-cover.webp",
+   "cover": "media/leret-leret/new-year-cover.jpg",
    "summary": "Arms wearing No. 74 reach for champagne as the knit pattern turns into bubbles.",
    "role": "Storyboard artist and animator",
    "did": [
