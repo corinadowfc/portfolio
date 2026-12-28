@@ -220,20 +220,24 @@
    "client": "Palatial",
    "color": "#1b1b1f",
    "cover": "media/platform/laptop-and-phone.jpg",
-   "summary": "A cloud platform that optimizes 3D architectural scenes, then streams them in the browser with geospatial context, real-time collaboration and live annotation tools.",
-   "role": "Product manager and C++ engineer",
+   "summary": "An online platform that turns architectural 3D models into interactive experiences in the browser. Users submit a project on a dashboard, and an automated pipeline imports, optimizes and packages it in Unreal Engine. It then streams from the cloud, with geospatial context, real-time collaboration and live annotation tools.",
+   "role": "Technical product manager and C++ engineer",
    "did": [
-    "Designed the optimization functionality and put it into the platform, to reduce draw calls and duplicate textures in incoming 3D scenes.",
-    "Created custom C++ classes and tasks for Unreal Engine editor tools that run these optimizations.",
-    "Used Dataprep from Datasmith to recognize and process models according to the 3D software they came from.",
-    "Managed the product."
+    "Led the product as Technical Product Manager, defining the pipeline architecture, managing the team's tasks and contributing directly to development.",
+    "Designed the optimization stage applied to every imported model, reducing draw calls and duplicate textures before streaming.",
+    "Developed the Hierarchy Merge and Instancing functions in C++, and contributed to the debugging, redesign and refinement of the other optimization functions.",
+    "Conceived and designed the source-detection process, which identifies the 3D software behind each model so that every optimization adapts to it. Implemented in Python by the CTO.",
+    "Developed most of the Unreal Engine pawns and in-experience tools, and the Blueprint messaging between the application and the cloud pixel streaming service.",
+    "Partnered with the CTO on architectural changes to the pipeline queue and overall workflow."
    ],
    "tools": [
     "Unreal Engine",
     "C++",
+    "Blueprints",
     "Datasmith",
     "Dataprep",
     "Nanite",
+    "Pixel Streaming",
     "CoreWeave",
     "TensorWorks",
     "DynamoDB",
@@ -259,7 +263,7 @@
     },
     {
      "role": "React developer",
-     "name": "Anurag"
+     "name": "Anurag Kacham"
     },
     {
      "role": "UI",
@@ -277,20 +281,74 @@
    "blocks": [
     {
      "type": "points",
+     "title": "How the pipeline works",
+     "text": "",
+     "items": [
+      {
+       "title": "1. Submit",
+       "text": "A user creates a project on the dashboard, with a name and the Datasmith files to import."
+      },
+      {
+       "title": "2. Queue",
+       "text": "A webhook sends the job to the queue, which prompts a remote machine to start it."
+      },
+      {
+       "title": "3. Prepare",
+       "text": "A Python-led process checks that the Unreal Engine template project is clean, then opens it in headless mode so no resources are spent on display."
+      },
+      {
+       "title": "4. Import and optimize",
+       "text": "A Dataprep recipe imports the Datasmith files one by one. After each import, the optimization functions run in a specific order."
+      },
+      {
+       "title": "5. Package",
+       "text": "Only the necessary files move to a cleaner template, with lighting and post-processing already set up. The project is packaged there and sent to the server."
+      },
+      {
+       "title": "6. Stream",
+       "text": "A pixel streaming instance loads the package in the cloud, using CoreWeave and TensorWorks."
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "The platform in use",
+     "text": "",
+     "columns": 3,
+     "items": [
+      {
+       "src": "media/platform/dashboard.mp4",
+       "caption": "Dashboard",
+       "poster": "media/platform/dashboard-still.webp"
+      },
+      {
+       "src": "media/platform/queue.mp4",
+       "caption": "Queue",
+       "poster": "media/platform/queue-still.webp"
+      },
+      {
+       "src": "media/platform/highlight-reel.mp4",
+       "caption": "Highlight reel",
+       "poster": "media/platform/highlight-reel-still.webp"
+      }
+     ]
+    },
+    {
+     "type": "points",
      "title": "How the optimization works",
      "text": "",
      "items": [
       {
-       "title": "Merging by hierarchy",
-       "text": "Meshes that belong to the same hierarchy are merged, so fewer meshes are rendered and there are fewer draw calls."
+       "title": "Recognizing the source software",
+       "text": "Before importing, the pipeline parses the Datasmith file to find which 3D software it came from, and stores the result. At the optimization step it passes that along, so each function uses the right tags and search method for Revit families, Rhino blocks or 3ds Max groups."
+      },
+      {
+       "title": "Hierarchy merge",
+       "text": "Repeated objects such as furniture arrive with tags, like the name of a Rhino block. This C++ function spots a tagged hierarchy and searches the whole scene recursively for others like it. It merges the first one into a single mesh, corrects the pivot point to match the original, and replaces every other copy with it. Fewer meshes means fewer draw calls."
       },
       {
        "title": "Cluster merging",
        "text": "Meshes are merged in clusters, based on their distance and material type."
-      },
-      {
-       "title": "Recognizing the source software",
-       "text": "Dataprep from Datasmith reads tag conventions specific to each 3D program, to recognize Revit families, Rhino blocks and 3ds Max groups."
       },
       {
        "title": "Replacing duplicates",
@@ -298,7 +356,7 @@
       },
       {
        "title": "Instancing",
-       "text": "Identical meshes are turned into instances, to reduce draw calls further."
+       "text": "This C++ function combines Datasmith tags with hashed model properties to find identical models across the whole scene, even when they are mirrored or use different materials. Each group of copies becomes an instanced static mesh, reducing draw calls further."
       },
       {
        "title": "Nanite",
@@ -311,22 +369,17 @@
      ]
     },
     {
-     "type": "media",
-     "title": "The platform in use",
+     "type": "points",
+     "title": "Connecting the browser and Unreal Engine",
      "text": "",
-     "columns": 3,
      "items": [
       {
-       "src": "https://www.youtube.com/watch?v=HCC-qh26t2w",
-       "caption": "Dashboard"
+       "title": "Adapting to the device",
+       "text": "Blueprints receive the device type and orientation, even when it changes partway through a session."
       },
       {
-       "src": "https://www.youtube.com/watch?v=v7zOXv7edCc",
-       "caption": "Queue"
-      },
-      {
-       "src": "https://www.youtube.com/watch?v=vlZA4zdIJE8",
-       "caption": "Highlight reel"
+       "title": "Sending messages back",
+       "text": "They also send messages out, such as when a user quits, and pass along live annotations to be stored using dedicated servers."
       }
      ]
     },
@@ -359,16 +412,19 @@
    "hidden": false,
    "size": "medium",
    "title": "Unreal Engine optimization plugins",
-   "kind": "C++ code plugins",
+   "kind": "C++ Editor Plugins",
    "year": "2024",
    "client": "Palatial",
    "color": "#3f5c00",
    "cover": "media/plugins/cover.jpg",
-   "summary": "A suite of C++ plugins for Unreal Engine that detect duplicate assets, merge hierarchies and create instances, cutting draw calls, memory use and load times in heavy scenes.",
-   "role": "Product manager and C++ engineer",
+   "summary": "A suite of C++ plugins for Unreal Engine that detect duplicate assets, merge hierarchies and create instances, cutting draw calls, memory use and load times in heavy scenes. The same functions power the optimization stage of Palatial's content delivery platform.",
+   "role": "Technical product manager and C++ engineer",
    "did": [
-    "Created custom C++ classes and tasks for Unreal Engine editor tools that detect duplicates, merge hierarchies and create instances.",
-    "Managed the product."
+    "Led product management for the plugin suite.",
+    "Designed the optimization functionality, focused on reducing draw calls and duplicate assets in scenes imported from other 3D software.",
+    "Developed the Hierarchy Merge function in C++, from detecting repeated objects to merging and replacing them across the scene.",
+    "Developed the Instancing function in C++, which hashes model properties to identify identical models across the scene and converts them into instanced static meshes.",
+    "Contributed to the debugging, redesign and refinement of the other optimization functions, including duplicate replacement."
    ],
    "tools": [
     "Unreal Engine",
@@ -407,7 +463,7 @@
      "type": "media",
      "title": "Analyze the scene",
      "text": "",
-     "columns": 2,
+     "columns": 3,
      "items": [
       {
        "src": "media/plugins/toolkit.jpg",
@@ -416,6 +472,56 @@
       {
        "src": "media/plugins/scene-analysis.jpg",
        "caption": ""
+      },
+      {
+       "src": "media/plugins/affected-assets.jpg",
+       "caption": ""
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "title": "How Hierarchy Merge works",
+     "text": "",
+     "items": [
+      {
+       "title": "1. Read the tags",
+       "text": "Datasmith carries over metadata from the original 3D software, such as the name of a Rhino block. The function reads those tags to identify objects that belong together."
+      },
+      {
+       "title": "2. Find the copies",
+       "text": "When it detects a tagged hierarchy, it searches the whole scene recursively for others like it."
+      },
+      {
+       "title": "3. Merge the reference",
+       "text": "The first match becomes the reference. It is merged into a single mesh, and its pivot point is corrected to match the original."
+      },
+      {
+       "title": "4. Replace the rest",
+       "text": "Every other copy in the scene is replaced with the merged version, reducing the number of draw calls."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "title": "How Instancing works",
+     "text": "",
+     "items": [
+      {
+       "title": "1. Read the tags",
+       "text": "The function uses the Datasmith tags for Rhino blocks, Revit families and 3ds Max groups."
+      },
+      {
+       "title": "2. Hash and compare",
+       "text": "It also hashes the properties of each model and compares them with the whole scene. Identical models are recognized even when they are mirrored or use different materials."
+      },
+      {
+       "title": "3. Map the copies",
+       "text": "Identical copies are mapped into groups across the scene."
+      },
+      {
+       "title": "4. Create the instances",
+       "text": "Each group becomes an instanced static mesh, reducing the number of draw calls."
       }
      ]
     },
@@ -666,8 +772,9 @@
     }
    ],
    "hero": {
-    "src": "https://www.youtube.com/watch?v=yZnPZifzdeo",
-    "caption": ""
+    "src": "media/keynote/keynote-trailer.mp4",
+    "caption": "",
+    "poster": "media/keynote/keynote-trailer-still.webp"
    },
    "blocks": [
     {
@@ -676,6 +783,14 @@
      "text": "",
      "columns": 2,
      "items": [
+      {
+       "src": "media/keynote/speaker.png",
+       "caption": ""
+      },
+      {
+       "src": "media/keynote/stage-interior.png",
+       "caption": ""
+      },
       {
        "src": "media/keynote/stage-1.jpg",
        "caption": ""
@@ -703,6 +818,14 @@
       {
        "src": "media/keynote/blockout.png",
        "caption": "Early stage layout"
+      },
+      {
+       "src": "media/keynote/blockout-wide.png",
+       "caption": ""
+      },
+      {
+       "src": "media/keynote/in-between-space.jpg",
+       "caption": "In-between space"
       },
       {
        "src": "media/keynote/controls.jpg",
@@ -784,7 +907,8 @@
      "items": [
       {
        "src": "https://sketchfab.com/models/7803bf833b6c4b2e93038cc1550c48cf/embed",
-       "caption": ""
+       "caption": "",
+       "poster": "media/leret-leret/rooms-3d.jpg"
       }
      ]
     }
@@ -1005,7 +1129,8 @@
      "items": [
       {
        "src": "https://sketchfab.com/models/976b42fd7b5441b180455a8d33b29e7f/embed",
-       "caption": ""
+       "caption": "",
+       "poster": "media/leret-leret/oranges-3d.jpg"
       }
      ]
     }
@@ -1076,7 +1201,8 @@
      "items": [
       {
        "src": "https://sketchfab.com/models/3ae0d468721c414ba1c5a61854c52e36/embed",
-       "caption": ""
+       "caption": "",
+       "poster": "media/leret-leret/beach-3d.jpg"
       }
      ]
     }
