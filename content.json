@@ -816,7 +816,7 @@
    ],
    "credits": [],
    "hero": {
-    "src": "https://framerusercontent.com/assets/jfxD09hcTpLs6xAR6HIET7dUA0.mp4",
+    "src": "media/sol-de-janeiro/sdj-brazil.mp4",
     "caption": "",
     "poster": "media/home/jfxd09hctpls6xar6hiet7dua0-still.webp"
    },
@@ -828,12 +828,12 @@
      "columns": 2,
      "items": [
       {
-       "src": "https://framerusercontent.com/assets/I6ZBWvROcz17kFzAuxvBENS3CY.mp4",
+       "src": "media/sol-de-janeiro/sdj-brazil-zooms.mp4",
        "caption": "",
        "poster": "media/home/i6zbwvrocz17kfzauxvbens3cy-still.webp"
       },
       {
-       "src": "https://framerusercontent.com/assets/0Mme1ep7xfLIQz7OLO4MwXh9kyM.mp4",
+       "src": "media/sol-de-janeiro/sdj-brazil-zooms-2.mp4",
        "caption": "",
        "poster": "media/home/0mme1ep7xfliqz7olo4mwxh9kym-still.webp"
       }
