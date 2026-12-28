@@ -15,9 +15,10 @@
   "title": "Corina Dow",
   "photo": "media/site/corina-dow.jpg",
   "paragraphs": [
-   "Tech innovator and spatial designer who transforms ideas into immersive digital experiences. A graduate of the Southern California Institute of Architecture (SCI-Arc), she combines architectural thinking with advanced visualization technology to create compelling digital environments. Her work spans from visualization to enterprise-scale VR solutions, leveraging expertise in real-time rendering, motion capture, and interactive development.",
-   "While leading product innovation and technical direction at Palatial XR, where she delivered breakthrough virtual reality experiences for global brands and financial institutions, Corina identified an opportunity to serve clients seeking customized immersive solutions. This led her to found CID 3D, a studio dedicated to creating bespoke digital experiences that bridge the gap between imagination and technology. Her projects with CID range from animated GIFs to immersive high-fidelity VR environments.",
-   "Corina's expertise spans Unreal Engine, Meta Quest, Microsoft HoloLens, and Unity. Her background in architectural visualization and 3D modeling, combined with deep expertise in XR development, allows her to bridge the gap between creative vision and technical execution."
+   "I am a creative technologist and 3D generalist, currently working as a Technical Artist on the Immersive Experiences team at HKS Architects.",
+   "My skills include visualization, 3D modeling and animation, performance optimization, and Unreal Engine development in both C++ and Blueprints. I also have experience with Unity, Meta Quest and Microsoft HoloLens. I learn quickly and adapt easily to new tools and changing requirements, and I am currently learning Vizrt to expand into broadcast graphics.",
+   "I also take on freelance work through my studio, CID 3D, with projects ranging from animated GIFs to high-fidelity VR environments. One highlight is a 16K animation for two synchronized LED walls at the Korean Culture Center in Manhattan, which I designed, animated and rendered in Unreal Engine.",
+   "Previously, at Palatial, I was a technical product manager and C++ engineer, working on a pixel streaming platform and a suite of optimization plugins for Unreal Engine. I am a graduate of the Southern California Institute of Architecture (SCI-Arc), and I combine architectural thinking with real-time visualization in my work."
   ],
   "clientsTitle": "Clients",
   "clients": [
