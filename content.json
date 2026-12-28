@@ -417,11 +417,13 @@
    "client": "Palatial",
    "color": "#3f5c00",
    "cover": "media/plugins/cover.jpg",
-   "summary": "A suite of C++ plugins for Unreal Engine that detect duplicate assets, merge hierarchies and create instances, cutting draw calls, memory use and load times in heavy scenes.",
-   "role": "Product manager and C++ engineer",
+   "summary": "A suite of C++ plugins for Unreal Engine that detect duplicate assets, merge hierarchies and create instances, cutting draw calls, memory use and load times in heavy scenes. The same functions power the optimization stage of Palatial's content delivery platform.",
+   "role": "Technical product manager and C++ engineer",
    "did": [
-    "Created custom C++ classes and tasks for Unreal Engine editor tools that detect duplicates, merge hierarchies and create instances.",
-    "Managed the product."
+    "Led product management for the plugin suite.",
+    "Designed the optimization functionality, focused on reducing draw calls and duplicate assets in scenes imported from other 3D software.",
+    "Developed the Hierarchy Merge function in C++, from detecting repeated objects to merging and replacing them across the scene.",
+    "Contributed to the debugging, redesign and refinement of the other optimization functions, including duplicate replacement and instancing."
    ],
    "tools": [
     "Unreal Engine",
@@ -473,6 +475,29 @@
       {
        "src": "media/plugins/affected-assets.jpg",
        "caption": ""
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "title": "How Hierarchy Merge works",
+     "text": "",
+     "items": [
+      {
+       "title": "1. Read the tags",
+       "text": "Datasmith carries over metadata from the original 3D software, such as the name of a Rhino block. The function reads those tags to identify objects that belong together."
+      },
+      {
+       "title": "2. Find the copies",
+       "text": "When it detects a tagged hierarchy, it searches the whole scene recursively for others like it."
+      },
+      {
+       "title": "3. Merge the reference",
+       "text": "The first match becomes the reference. It is merged into a single mesh, and its pivot point is corrected to match the original."
+      },
+      {
+       "title": "4. Replace the rest",
+       "text": "Every other copy in the scene is replaced with the merged version, reducing the number of draw calls."
       }
      ]
     },
