@@ -1078,7 +1078,7 @@
   {
    "slug": "bunker-hill-towers",
    "section": "architecture",
-   "hidden": false,
+   "hidden": true,
    "size": "medium",
    "title": "Bunker Hill Towers",
    "kind": "Mixed-use tower complex",
@@ -1138,7 +1138,7 @@
   {
    "slug": "barcelona-public-library",
    "section": "architecture",
-   "hidden": false,
+   "hidden": true,
    "size": "medium",
    "title": "Barcelona Public Library",
    "kind": "Public library",
@@ -1193,7 +1193,7 @@
   {
    "slug": "boyle-heights-housing",
    "section": "architecture",
-   "hidden": false,
+   "hidden": true,
    "size": "medium",
    "title": "Boyle Heights Housing Complex",
    "kind": "Multi-family housing",
@@ -1243,7 +1243,7 @@
   {
    "slug": "phygital-architecture",
    "section": "architecture",
-   "hidden": false,
+   "hidden": true,
    "size": "medium",
    "title": "Phygital Architecture",
    "kind": "Small housing complex",
@@ -1308,7 +1308,7 @@
   {
    "slug": "predictable-los-angeles",
    "section": "architecture",
-   "hidden": false,
+   "hidden": true,
    "size": "medium",
    "title": "Predictable Los Angeles",
    "kind": "City redevelopment",

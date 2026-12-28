@@ -65,8 +65,9 @@ function build() {
   const put = (rel, data) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); keep.add(rel); };
   const page = (rel, id) => put(rel, make(c, { base: '../'.repeat(rel.split('/').length - 1) }).html(id));
   page('index.html', 'home');
-  ['architecture', 'about', 'contact'].forEach(p => page(p + '/index.html', p));
   const live = c.projects.filter(p => !p.hidden);
+  // The Architecture page and its menu link only exist while an architecture project is visible.
+  ['architecture', 'about', 'contact'].filter(p => p !== 'architecture' || live.some(x => x.section === p)).forEach(p => page(p + '/index.html', p));
   live.forEach(p => page('work/' + p.slug + '/index.html', 'work/' + p.slug));
   ['site.css', 'site.js'].forEach(f => put(f, fs.readFileSync(path.join(__dirname, f))));
   // Old Framer addresses send visitors to the new pages.
