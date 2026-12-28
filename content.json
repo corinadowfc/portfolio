@@ -808,7 +808,8 @@
      "items": [
       {
        "src": "https://sketchfab.com/models/7803bf833b6c4b2e93038cc1550c48cf/embed",
-       "caption": ""
+       "caption": "",
+       "poster": "media/leret-leret/rooms-3d.jpg"
       }
      ]
     }
@@ -1029,7 +1030,8 @@
      "items": [
       {
        "src": "https://sketchfab.com/models/976b42fd7b5441b180455a8d33b29e7f/embed",
-       "caption": ""
+       "caption": "",
+       "poster": "media/leret-leret/oranges-3d.jpg"
       }
      ]
     }
@@ -1100,7 +1102,8 @@
      "items": [
       {
        "src": "https://sketchfab.com/models/3ae0d468721c414ba1c5a61854c52e36/embed",
-       "caption": ""
+       "caption": "",
+       "poster": "media/leret-leret/beach-3d.jpg"
       }
      ]
     }
