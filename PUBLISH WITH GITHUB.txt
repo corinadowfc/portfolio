@@ -40,7 +40,8 @@ If the key is ever lost or seen by someone, delete it on that same GitHub page
 and make a new one.
 
 E. BEFORE YOU LEAVE FRAMER
-1. In the editor, click "Copy files from Framer". Then commit and push.
+1. In the editor, replace the images and videos that still load from Framer with
+   your own files. Publish tells you how many are left. Then commit and push.
 
 F. CONNECT CID-3D.COM (last, once you are happy with the site)
 1. In the repository: Settings > Pages > Custom domain: www.cid-3d.com > Save.
