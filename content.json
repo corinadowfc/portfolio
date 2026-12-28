@@ -573,16 +573,18 @@
    "summary": "A digital twin of the Avon Air Force air range base, built from GIS data and visualized in Unreal Engine.",
    "role": "Designer and developer",
    "did": [
-    "Built the terrain from a heightmap.",
+    "Built the terrain from a heightmap from USGS.",
     "Edited shapefiles in ArcGIS for the streets, roads, rivers and other water bodies.",
-    "Used GIS masks to populate the landscape in Unreal Engine with millions of trees, in a quick, data-driven and performant way.",
+    "Used GIS masks to populate the landscape in Unreal Engine with millions of trees, in a quick, data-driven and performant way using PCG.",
     "Designed and developed the real-time visualization in Unreal Engine.",
     "Kept the project under version control in GitHub."
    ],
    "tools": [
     "Unreal Engine",
     "ArcGIS",
-    "GitHub"
+    "GitHub",
+    "USGS",
+    "PCG"
    ],
    "credits": [
     {
@@ -610,7 +612,7 @@
       },
       {
        "title": "Millions of trees from masks",
-       "text": "GIS masks were used to populate the landscape in Unreal Engine. This made it possible to place millions of trees in a quick, data-driven and performant way."
+       "text": "GIS masks were used to populate the landscape in Unreal Engine. This made it possible to place millions of trees in a quick, data-driven and performant way by leveraging PCG and Landscape material layers."
       }
      ]
     },
@@ -684,7 +686,8 @@
    "tools": [
     "Unreal Engine",
     "Meta Quest",
-    "Photoshop"
+    "Photoshop",
+    "Blueprints"
    ],
    "credits": [
     {
