@@ -223,12 +223,12 @@
    "summary": "An online platform that turns architectural 3D models into interactive experiences in the browser. Users submit a project on a dashboard, and an automated pipeline imports, optimizes and packages it in Unreal Engine. It then streams from the cloud, with geospatial context, real-time collaboration and live annotation tools.",
    "role": "Technical product manager and C++ engineer",
    "did": [
-    "Led the product as Technical Product Manager: drew the pipeline architecture, managed the team's tasks and built parts of it myself.",
-    "Designed the optimization step that runs on every imported model, to cut draw calls and duplicate textures before streaming.",
-    "Wrote the Hierarchy Merge function in C++, and helped debug, rethink and rebuild the other optimization functions.",
-    "Came up with the step that detects which 3D software a model came from, so each optimization adapts to it. The CTO wrote it in Python.",
-    "Built most of the Unreal Engine pawns that start the experience and the tools inside it, plus the Blueprints that exchange messages with the pixel streaming machine in the cloud.",
-    "Worked with the CTO on changes to the pipeline queue and overall workflow."
+    "Led the product as Technical Product Manager, defining the pipeline architecture, managing the team's tasks and contributing directly to development.",
+    "Designed the optimization stage applied to every imported model, reducing draw calls and duplicate textures before streaming.",
+    "Developed the Hierarchy Merge function in C++, and contributed to the debugging, redesign and refinement of the other optimization functions.",
+    "Conceived and designed the source-detection process, which identifies the 3D software behind each model so that every optimization adapts to it. Implemented in Python by the CTO.",
+    "Developed most of the Unreal Engine pawns and in-experience tools, and the Blueprint messaging between the application and the cloud pixel streaming service.",
+    "Partnered with the CTO on architectural changes to the pipeline queue and overall workflow."
    ],
    "tools": [
     "Unreal Engine",
