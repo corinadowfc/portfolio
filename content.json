@@ -463,11 +463,13 @@
    "year": "2025",
    "client": "Aurum Systems",
    "color": "#1f3d52",
-   "cover": "https://framerusercontent.com/images/ZpyAEBRdofEmkSMC9Xwa1nYQBw.png",
+   "cover": "media/avon-digital-twin/avon-range-1.png",
    "summary": "A digital twin of the Avon Air Force air range base, built from GIS data and visualized in Unreal Engine.",
    "role": "Designer and developer",
    "did": [
-    "Processed the GIS data in ArcGIS.",
+    "Built the terrain from a heightmap.",
+    "Edited shapefiles in ArcGIS for the streets, roads, rivers and other water bodies.",
+    "Used GIS masks to populate the landscape in Unreal Engine with millions of trees, in a quick, data-driven and performant way.",
     "Designed and developed the real-time visualization in Unreal Engine.",
     "Kept the project under version control in GitHub."
    ],
@@ -483,10 +485,45 @@
     }
    ],
    "hero": {
-    "src": "https://framerusercontent.com/images/ZpyAEBRdofEmkSMC9Xwa1nYQBw.png",
+    "src": "media/avon-digital-twin/avon-range-1.png",
     "caption": ""
    },
    "blocks": [
+    {
+     "type": "points",
+     "title": "How the landscape was built",
+     "text": "",
+     "items": [
+      {
+       "title": "Terrain from a heightmap",
+       "text": "The terrain itself was built from a heightmap."
+      },
+      {
+       "title": "Roads and water from shapefiles",
+       "text": "Shapefiles for the streets, roads, rivers and other water bodies were edited in ArcGIS."
+      },
+      {
+       "title": "Millions of trees from masks",
+       "text": "GIS masks were used to populate the landscape in Unreal Engine. This made it possible to place millions of trees in a quick, data-driven and performant way."
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "The masks behind the landscape",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/avon-digital-twin/tree-mask.png",
+       "caption": "Tree mask"
+      },
+      {
+       "src": "media/avon-digital-twin/grass-mask.png",
+       "caption": "Grass mask"
+      }
+     ]
+    },
     {
      "type": "media",
      "title": "Views of the range",
@@ -494,27 +531,27 @@
      "columns": 2,
      "items": [
       {
-       "src": "https://framerusercontent.com/images/eHrOa91snH0qNeXqFTYu7eyjRo.png",
+       "src": "media/avon-digital-twin/avon-range-2.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/3GfECrCJnpfN6NrtDo36dvANCh4.png",
+       "src": "media/avon-digital-twin/avon-range-3.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/M1zKa47thTrzy2Z2fm9vBwQ2X9U.png",
+       "src": "media/avon-digital-twin/avon-range-4.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/KuE5RHkWGLfn5eCMy8MQDziPlY.png",
+       "src": "media/avon-digital-twin/avon-range-5.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/YpR9specqiwDU6MOU5wL0t6JzY.png",
+       "src": "media/avon-digital-twin/avon-range-6.png",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/wfcWovEvtU1jjNSINyAUdsL4Sy0.png",
+       "src": "media/avon-digital-twin/avon-range-7.png",
        "caption": ""
       }
      ]
