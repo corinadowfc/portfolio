@@ -317,16 +317,19 @@
      "columns": 3,
      "items": [
       {
-       "src": "https://www.youtube.com/watch?v=HCC-qh26t2w",
-       "caption": "Dashboard"
+       "src": "media/platform/dashboard.mp4",
+       "caption": "Dashboard",
+       "poster": "media/platform/dashboard-still.webp"
       },
       {
-       "src": "https://www.youtube.com/watch?v=v7zOXv7edCc",
-       "caption": "Queue"
+       "src": "media/platform/queue.mp4",
+       "caption": "Queue",
+       "poster": "media/platform/queue-still.webp"
       },
       {
-       "src": "https://www.youtube.com/watch?v=vlZA4zdIJE8",
-       "caption": "Highlight reel"
+       "src": "media/platform/highlight-reel.mp4",
+       "caption": "Highlight reel",
+       "poster": "media/platform/highlight-reel-still.webp"
       }
      ]
     },
@@ -407,7 +410,7 @@
      "type": "media",
      "title": "Analyze the scene",
      "text": "",
-     "columns": 2,
+     "columns": 3,
      "items": [
       {
        "src": "media/plugins/toolkit.jpg",
@@ -415,6 +418,10 @@
       },
       {
        "src": "media/plugins/scene-analysis.jpg",
+       "caption": ""
+      },
+      {
+       "src": "media/plugins/affected-assets.jpg",
        "caption": ""
       }
      ]
@@ -666,8 +673,9 @@
     }
    ],
    "hero": {
-    "src": "https://www.youtube.com/watch?v=yZnPZifzdeo",
-    "caption": ""
+    "src": "media/keynote/keynote-trailer.mp4",
+    "caption": "",
+    "poster": "media/keynote/keynote-trailer-still.webp"
    },
    "blocks": [
     {
@@ -676,6 +684,14 @@
      "text": "",
      "columns": 2,
      "items": [
+      {
+       "src": "media/keynote/speaker.png",
+       "caption": ""
+      },
+      {
+       "src": "media/keynote/stage-interior.png",
+       "caption": ""
+      },
       {
        "src": "media/keynote/stage-1.jpg",
        "caption": ""
@@ -703,6 +719,14 @@
       {
        "src": "media/keynote/blockout.png",
        "caption": "Early stage layout"
+      },
+      {
+       "src": "media/keynote/blockout-wide.png",
+       "caption": ""
+      },
+      {
+       "src": "media/keynote/in-between-space.jpg",
+       "caption": "In-between space"
       },
       {
        "src": "media/keynote/controls.jpg",
