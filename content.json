@@ -225,7 +225,7 @@
    "did": [
     "Led the product as Technical Product Manager, defining the pipeline architecture, managing the team's tasks and contributing directly to development.",
     "Designed the optimization stage applied to every imported model, reducing draw calls and duplicate textures before streaming.",
-    "Developed the Hierarchy Merge function in C++, and contributed to the debugging, redesign and refinement of the other optimization functions.",
+    "Developed the Hierarchy Merge and Instancing functions in C++, and contributed to the debugging, redesign and refinement of the other optimization functions.",
     "Conceived and designed the source-detection process, which identifies the 3D software behind each model so that every optimization adapts to it. Implemented in Python by the CTO.",
     "Developed most of the Unreal Engine pawns and in-experience tools, and the Blueprint messaging between the application and the cloud pixel streaming service.",
     "Partnered with the CTO on architectural changes to the pipeline queue and overall workflow."
@@ -356,7 +356,7 @@
       },
       {
        "title": "Instancing",
-       "text": "Identical meshes are turned into instances, to reduce draw calls further."
+       "text": "This C++ function combines Datasmith tags with hashed model properties to find identical models across the whole scene, even when they are mirrored or use different materials. Each group of copies becomes an instanced static mesh, reducing draw calls further."
       },
       {
        "title": "Nanite",
@@ -423,7 +423,8 @@
     "Led product management for the plugin suite.",
     "Designed the optimization functionality, focused on reducing draw calls and duplicate assets in scenes imported from other 3D software.",
     "Developed the Hierarchy Merge function in C++, from detecting repeated objects to merging and replacing them across the scene.",
-    "Contributed to the debugging, redesign and refinement of the other optimization functions, including duplicate replacement and instancing."
+    "Developed the Instancing function in C++, which hashes model properties to identify identical models across the scene and converts them into instanced static meshes.",
+    "Contributed to the debugging, redesign and refinement of the other optimization functions, including duplicate replacement."
    ],
    "tools": [
     "Unreal Engine",
@@ -498,6 +499,29 @@
       {
        "title": "4. Replace the rest",
        "text": "Every other copy in the scene is replaced with the merged version, reducing the number of draw calls."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "title": "How Instancing works",
+     "text": "",
+     "items": [
+      {
+       "title": "1. Read the tags",
+       "text": "The function uses the Datasmith tags for Rhino blocks, Revit families and 3ds Max groups."
+      },
+      {
+       "title": "2. Hash and compare",
+       "text": "It also hashes the properties of each model and compares them with the whole scene. Identical models are recognized even when they are mirrored or use different materials."
+      },
+      {
+       "title": "3. Map the copies",
+       "text": "Identical copies are mapped into groups across the scene."
+      },
+      {
+       "title": "4. Create the instances",
+       "text": "Each group becomes an instanced static mesh, reducing the number of draw calls."
       }
      ]
     },
