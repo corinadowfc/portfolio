@@ -68,7 +68,7 @@
    "year": "2025",
    "client": "Redgert",
    "color": "#6f2a78",
-   "cover": "https://framerusercontent.com/images/fWixYTeRUpOdZUOW5MUKgflwY0.jpg",
+   "cover": "media/k-beauty-led-wall/cover.jpg",
    "summary": "A 16K rendered video sequence for two large LED walls at the Korean Culture Center in Manhattan, New York. It is a 3D animation of downtown Seoul and its metro rail, with a train that moves seamlessly from one wall to the other.",
    "role": "Designer, 3D animator and video developer",
    "did": [
@@ -98,7 +98,7 @@
     }
    ],
    "hero": {
-    "src": "https://framerusercontent.com/assets/dYuORcFjMEG0EKoab4bTzF5QvE.mp4",
+    "src": "media/k-beauty-led-wall/c0184-optimized.mp4",
     "caption": "",
     "poster": "media/home/dyuorcfjmeg0ekoab4btzf5qve-still.webp"
    },
@@ -126,25 +126,38 @@
      "type": "media",
      "title": "The sequence on the wall",
      "text": "",
+     "columns": 1,
+     "items": [
+      {
+       "src": "media/k-beauty-led-wall/c0170.mp4",
+       "caption": "",
+       "poster": "media/k-beauty-led-wall/c0170-still.webp"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "",
+     "text": "",
      "columns": 2,
      "items": [
       {
-       "src": "https://framerusercontent.com/assets/yKdZXvWK00RutCd08IjZT2pEA.mp4",
+       "src": "media/k-beauty-led-wall/c0177.mp4",
        "caption": "",
        "poster": "media/home/ykdzxvwk00rutcd08ijzt2pea-still.webp"
       },
       {
-       "src": "https://framerusercontent.com/assets/UFC049xARIYJ8kQwsHaFDe9QztI.mp4",
+       "src": "media/k-beauty-led-wall/c0145.mp4",
        "caption": "",
        "poster": "media/home/ufc049xariyj8kqwshafde9qzti-still.webp"
       },
       {
-       "src": "https://framerusercontent.com/assets/kwf42ZsMYPUHxHUNUB0mzLEX0.mp4",
+       "src": "media/k-beauty-led-wall/c0141.mp4",
        "caption": "",
        "poster": "media/home/kwf42zsmypuhxhunub0mzlex0-still.webp"
       },
       {
-       "src": "https://framerusercontent.com/assets/KZMmjxLy8rK5jfKKZlE6Rl3L8E.mp4",
+       "src": "media/k-beauty-led-wall/c0183.mp4",
        "caption": "",
        "poster": "media/home/kzmmjxly8rk5jfkkzle6rl3l8e-still.webp"
       }
@@ -157,39 +170,39 @@
      "columns": 3,
      "items": [
       {
-       "src": "https://framerusercontent.com/images/5L62s7mNT3bEmgrSj7F5BV2o.jpg",
+       "src": "media/k-beauty-led-wall/dsc00661.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/qBj6clZj1LmGdEuWiblknfzDk.jpg",
+       "src": "media/k-beauty-led-wall/dsc09520.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/OdXbCqX6G75wCIsKiNXHhN0a6FM.jpg",
+       "src": "media/k-beauty-led-wall/dsc09508.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/h7TPVNdNKcLbIAU3DLbWMOprP7o.jpg",
+       "src": "media/k-beauty-led-wall/dsc09951.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/VI56jeTjLudILkdhZJ0lXZ238.jpg",
+       "src": "media/k-beauty-led-wall/dsc00469.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/SbCl75bMCxuBdBF2BDCQvriWUx8.jpg",
+       "src": "media/k-beauty-led-wall/dsc00492.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/CuD3sjYQntOzhYIBSfPfKWNFuQ.jpg",
+       "src": "media/k-beauty-led-wall/dsc00483.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/CE6Vt0M0uhY6x1UThd8Af1E1qg.jpg",
+       "src": "media/k-beauty-led-wall/dsc09513.jpg",
        "caption": ""
       },
       {
-       "src": "https://framerusercontent.com/images/frr2HVsNMMDybtpD0xp7Yweemvw.jpg",
+       "src": "media/k-beauty-led-wall/dsc00607.jpg",
        "caption": ""
       }
      ]
