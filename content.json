@@ -412,7 +412,7 @@
    "hidden": false,
    "size": "medium",
    "title": "Unreal Engine optimization plugins",
-   "kind": "C++ code plugins",
+   "kind": "C++ Editor Plugins",
    "year": "2024",
    "client": "Palatial",
    "color": "#3f5c00",
