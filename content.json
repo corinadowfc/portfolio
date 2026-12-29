@@ -678,11 +678,15 @@
    "client": "Palatial for SK-II",
    "color": "#8c2a22",
    "cover": "media/skii/boutique-front.png",
-   "summary": "An immersive retail design experience built in Unreal Engine. Visitors explore different layouts of the boutique while voice-guided explanations of the materials and fixtures adapt to multiple languages.",
-   "role": "Interaction designer and developer",
+   "summary": "An immersive retail design experience in virtual reality, built in Unreal Engine. Visitors walk through the SK-II boutique, switch between design options for the front display, and open interactive screens about the materials and fixtures. Voice-guided explanations adapt to multiple languages.",
+   "role": "Interaction designer, developer and lighting artist",
    "did": [
-    "Designed the interactions for exploring the boutique in VR.",
-    "Developed the experience and its interactive UI in Unreal Engine."
+    "Developed the VR experience in Unreal Engine, with responsibility for all interaction, functionality and lighting.",
+    "Developed the gesture-based interactions for the UI.",
+    "Built spatial triggers that open the interactive screens as the visitor approaches.",
+    "Developed the slideshow functionality for the pop-up screens, with joystick control to move between images.",
+    "Created a wrist menu that lets visitors switch between design options for the front display.",
+    "Lit the space for an even, photorealistic result."
    ],
    "tools": [
     "Unreal Engine",
@@ -697,6 +701,10 @@
     },
     {
      "role": "Interaction design and development",
+     "name": "Corina Dow"
+    },
+    {
+     "role": "Lighting",
      "name": "Corina Dow"
     },
     {
@@ -716,8 +724,28 @@
    "blocks": [
     {
      "type": "media",
-     "title": "Exploring the materials",
-     "text": "",
+     "title": "Changing the front display",
+     "text": "A wrist menu switches the display at the front of the boutique between three design options.",
+     "columns": 3,
+     "items": [
+      {
+       "src": "media/skii/display-gue.jpg",
+       "caption": "Gue"
+      },
+      {
+       "src": "media/skii/display-barrel.jpg",
+       "caption": "Barrel"
+      },
+      {
+       "src": "media/skii/display-kitsune.jpg",
+       "caption": "Kitsune"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "Interactive screens",
+     "text": "Screens open as the visitor gets close, and the joystick moves between images.",
      "columns": 2,
      "items": [
       {
@@ -727,6 +755,30 @@
       {
        "src": "media/skii/hinoki.png",
        "caption": "Hinoki"
+      },
+      {
+       "src": "media/skii/slideshow-counselling.jpg",
+       "caption": "Private counselling"
+      },
+      {
+       "src": "media/skii/slideshow-gifting.jpg",
+       "caption": "Gifting"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "title": "Lighting the space",
+     "text": "",
+     "columns": 2,
+     "items": [
+      {
+       "src": "media/skii/boutique-front.png",
+       "caption": ""
+      },
+      {
+       "src": "media/skii/boutique-side.png",
+       "caption": ""
       }
      ]
     }
