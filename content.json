@@ -681,18 +681,18 @@
    "summary": "An immersive retail design experience in virtual reality, built in Unreal Engine. Visitors walk through the SK-II boutique, switch between design options for the front display, and open interactive screens about the materials and fixtures. Voice-guided explanations adapt to multiple languages.",
    "role": "Interaction designer, developer and lighting artist",
    "did": [
-    "Developed the VR experience in Unreal Engine, with responsibility for all interaction, functionality and lighting.",
+    "Developed the VR experience in Unreal Engine using Blueprints, with responsibility for all interaction, functionality and lighting.",
     "Developed the gesture-based interactions for the UI.",
     "Built spatial triggers that open the interactive screens as the visitor approaches.",
     "Developed the slideshow functionality for the pop-up screens, with joystick control to move between images.",
-    "Created a wrist menu that lets visitors switch between design options for the front display.",
+    "Designed and developed a wrist menu in Blueprints that lets visitors switch between design options for the front display.",
     "Lit the space for an even, photorealistic result."
    ],
    "tools": [
     "Unreal Engine",
+    "Blueprints",
     "Meta Quest",
-    "Photoshop",
-    "Blueprints"
+    "Photoshop"
    ],
    "credits": [
     {
