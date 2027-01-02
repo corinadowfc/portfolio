@@ -30,6 +30,7 @@ a.cardlink:hover h2{text-decoration:underline;text-decoration-thickness:2px}
 .facts{display:flex;flex-wrap:wrap;gap:12px 32px}.facts dt{color:var(--soft);font-size:15px}.facts dd{font-weight:600}
 .hero{position:relative}
 .hero .media>img,.hero .media>video{width:100%;max-height:84vh;object-fit:contain}
+.hero .phone{display:none}
 .hero .embed{max-width:calc(84vh*16/9);margin:auto}
 .breakdown{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
 .breakdown section{padding:clamp(32px,5vw,80px) var(--g)}
@@ -86,6 +87,7 @@ dialog.lightbox{border:0;padding:0;background:none;max-width:96vw;max-height:94v
  .c3,.c4{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:600px){
+ .has-phone .media{display:none}.has-phone .phone{display:block}
  body{font-size:16px}
  .top{flex-wrap:wrap;gap:0 16px;position:static}.logo img{height:46px}.top nav{gap:16px;font-size:15px}
  .card,.card.large{grid-column:1/-1}.large .thumb{aspect-ratio:4/3}

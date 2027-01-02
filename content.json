@@ -1081,6 +1081,67 @@
    ]
   },
   {
+   "slug": "piecework-joyride",
+   "section": "work",
+   "hidden": false,
+   "size": "small",
+   "title": "Piecework Joyride puzzle animation",
+   "kind": "3D product animation",
+   "year": "2025",
+   "client": "East East",
+   "color": "#1f5c33",
+   "cover": "media/piecework/cover.jpg",
+   "summary": "A 3D animation for the branding agency East East. The pieces of Piecework's Joyride puzzle fly into frame and assemble themselves into the finished picture.",
+   "role": "Designer, 3D artist and animator",
+   "did": [
+    "Delivered the project from start to finish, from design to final video.",
+    "Designed the animation and modeled the puzzle in Blender.",
+    "Animated the puzzle pieces and the camera, and rendered the sequence in Blender.",
+    "Completed the post-production in After Effects."
+   ],
+   "tools": [
+    "Blender",
+    "After Effects"
+   ],
+   "credits": [
+    {
+     "role": "Design, 3D modeling, animation and post-production",
+     "name": "Corina Dow"
+    }
+   ],
+   "hero": {
+    "src": "media/piecework/joyride-horizontal.mp4",
+    "caption": "",
+    "poster": "media/piecework/joyride-horizontal-still.jpg",
+    "phone": {
+     "src": "media/piecework/joyride-vertical.mp4",
+     "poster": "media/piecework/joyride-vertical-still.jpg"
+    }
+   },
+   "blocks": [
+    {
+     "type": "media",
+     "title": "From pieces to picture",
+     "text": "",
+     "columns": 3,
+     "items": [
+      {
+       "src": "media/piecework/joyride-1.jpg",
+       "caption": ""
+      },
+      {
+       "src": "media/piecework/joyride-2.jpg",
+       "caption": ""
+      },
+      {
+       "src": "media/piecework/joyride-3.jpg",
+       "caption": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "sol-de-janeiro",
    "section": "work",
    "hidden": false,

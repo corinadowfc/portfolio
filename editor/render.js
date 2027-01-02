@@ -95,6 +95,7 @@
       const sibs = content.projects.filter(x => x.section === p.section && !x.hidden), n = sibs.indexOf(p);
       const next = sibs.length > 1 ? sibs[(n + 1) % sibs.length] : null;
       const lum = c => { const m = /^#(..)(..)(..)$/.exec(c || ''); if (!m) return 0; const v = m.slice(1).map(h => { h = parseInt(h, 16) / 255; return h <= .03928 ? h / 12.92 : Math.pow((h + .055) / 1.055, 2.4); }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+      const phone = p.hero && p.hero.phone && p.hero.phone.src ? p.hero.phone : null;
       const color = /^#[0-9a-f]{6}$/i.test(p.color || '') ? p.color : '#14301c';
       const fact = (label, inner) => inner ? '<div><dt>' + label + '</dt>' + inner + '</div>' : '';
       const did = (p.did || []).map((_, j) => '<li' + item(j) + '>' + tools(moveTools + btn('del', 'Delete')) + t('span', path + '.did.' + j, '', 'Something you did on this project') + '</li>').join('');
@@ -113,8 +114,10 @@
         (edit ? '<div class="ed-note"><b>Notes to yourself (never published)</b>' + t('p', path + '.notes', '', 'Reminders, things to add') + '<label>Page color <input type="color" id="ed-color" data-color="' + path + '.color" value="' + color + '"></label></div>' : '') +
         '<div class="phead">' + t('h1', path + '.title', '', 'Project title') + '<dl class="facts">' +
         fact('Client', t('dd', path + '.client', '', 'Client')) + fact('Type', t('dd', path + '.kind', '', 'Type of work')) + fact('Year', t('dd', path + '.year', '', 'Year')) + '</dl></div>' +
-        '<figure class="hero">' + tools(btn('replace', 'Replace', 'data-target="' + path + '.hero.src"') + (p.hero && kindOf(p.hero.src).type !== 'image' ? btn('replace', 'Set still image', 'data-target="' + path + '.hero.poster" data-only="image"') : '')) +
-        '<div class="media"' + (edit ? ' data-drop="' + path + '.hero.src"' : '') + '>' + (p.hero ? media(p.hero.src, { alt: p.title, poster: p.hero.poster, eager: true }) : media('')) + '</div></figure>' +
+        '<figure class="hero' + (phone ? ' has-phone' : '') + '">' + tools(btn('replace', 'Replace', 'data-target="' + path + '.hero.src"') + (p.hero ? btn('replace', phone ? 'Replace phone version' : 'Add phone version', 'data-target="' + path + '.hero.phone.src"') : '') + (p.hero && kindOf(p.hero.src).type !== 'image' ? btn('replace', 'Set still image', 'data-target="' + path + '.hero.poster" data-only="image"') : '')) +
+        '<div class="media"' + (edit ? ' data-drop="' + path + '.hero.src"' : '') + '>' + (p.hero ? media(p.hero.src, { alt: p.title, poster: p.hero.poster, eager: true }) : media('')) + '</div>' +
+        // Optional second version of the main video, shown on phones instead of the wide one.
+        (phone ? '<div class="media phone">' + media(phone.src, { alt: p.title, poster: phone.poster, eager: true }) + '</div>' : '') + '</figure>' +
         '<div class="breakdown"><section class="what"><h2>What it is</h2>' + t('p', path + '.summary', '', 'Describe the project in two or three sentences') + '</section>' +
         '<section class="did"><h2>What I did</h2>' + t('p', path + '.role', 'role', 'Your role, for example: 3D animator') + '<ul' + list(path + '.did') + '>' + did + '</ul>' + add('did', path + '.did', 'Add a point') + '</section></div>' +
         '<div class="blocks"' + list(path + '.blocks') + '>' + blocks + '</div>' +

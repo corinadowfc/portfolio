@@ -5,6 +5,8 @@ EDITING YOUR WEBSITE
 2. Change text: click it and type.
 3. Change an image or video: drag a file from your computer onto it, or point at
    it and click Replace. You can also paste a YouTube, Vimeo or Sketchfab link.
+   For a main video that is too wide for phones, click "Add phone version" and
+   choose a vertical one. Phones show that one instead.
 4. Move things: point at a project, image, section or line, then drag the blue
    Move button, or use the arrows.
 5. On the home page, point at a project for: Open page, Size (large, medium,
